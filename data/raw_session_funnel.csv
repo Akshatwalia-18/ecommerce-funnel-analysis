@@ -1,0 +1,2310 @@
+device,country,source,medium,sessions,viewed_item,added_to_cart,began_checkout,added_shipping,added_payment,purchased
+desktop,United States,google,organic,28604,6065,1112,432,432,261,186
+desktop,United States,(direct),(none),21416,4524,893,352,352,211,157
+mobile,United States,google,organic,19646,4202,802,310,310,198,149
+mobile,United States,(direct),(none),14540,3029,618,248,248,164,126
+desktop,United States,<Other>,<Other>,13154,2674,495,197,197,104,75
+mobile,United States,<Other>,<Other>,9040,1827,358,127,127,71,51
+desktop,United States,<Other>,referral,8896,1921,384,160,160,101,73
+desktop,United States,shop.googlemerchandisestore.com,referral,7322,1619,355,148,148,109,88
+mobile,United States,<Other>,referral,6135,1303,264,100,100,62,50
+desktop,India,google,organic,6062,1281,230,84,84,54,45
+desktop,United States,(data deleted),(data deleted),5677,1479,348,154,154,122,92
+mobile,United States,shop.googlemerchandisestore.com,referral,5014,1180,265,111,111,71,52
+desktop,Canada,google,organic,4859,1002,197,75,75,48,35
+desktop,India,(direct),(none),4602,976,188,65,65,41,31
+mobile,India,google,organic,4284,892,138,48,48,29,23
+desktop,United States,google,cpc,4041,867,168,65,65,40,32
+mobile,United States,(data deleted),(data deleted),3988,1001,241,104,104,83,65
+desktop,Canada,(direct),(none),3601,838,172,68,68,45,32
+mobile,Canada,google,organic,3421,761,139,51,51,30,21
+mobile,India,(direct),(none),3067,647,131,51,51,33,24
+desktop,India,<Other>,<Other>,2839,578,116,40,40,25,18
+desktop,United States,<Other>,organic,2656,553,108,38,38,23,16
+mobile,United States,google,cpc,2598,533,96,35,35,20,15
+mobile,Canada,(direct),(none),2478,515,99,42,42,28,22
+desktop,Canada,<Other>,<Other>,2246,452,87,39,39,22,14
+desktop,United Kingdom,google,organic,2105,429,77,29,29,18,17
+desktop,India,<Other>,referral,1897,442,78,27,27,14,7
+mobile,India,<Other>,<Other>,1880,398,71,31,31,19,16
+mobile,United States,<Other>,organic,1775,351,71,24,24,12,11
+desktop,India,shop.googlemerchandisestore.com,referral,1597,371,69,30,30,21,17
+mobile,Canada,<Other>,<Other>,1588,300,56,28,28,13,9
+desktop,United Kingdom,(direct),(none),1526,333,65,24,24,16,12
+desktop,Canada,<Other>,referral,1488,323,56,24,24,15,11
+mobile,United Kingdom,google,organic,1393,276,49,15,15,10,7
+desktop,France,google,organic,1327,273,44,13,13,8,5
+mobile,India,<Other>,referral,1287,267,62,24,24,16,12
+desktop,India,(data deleted),(data deleted),1232,327,69,24,24,19,13
+desktop,Canada,shop.googlemerchandisestore.com,referral,1226,290,57,25,25,19,13
+desktop,Spain,google,organic,1221,258,47,17,17,10,8
+desktop,Germany,google,organic,1125,216,38,15,15,12,8
+desktop,China,google,organic,1118,238,38,10,10,3,2
+tablet,United States,google,organic,1067,230,47,18,18,9,5
+mobile,India,shop.googlemerchandisestore.com,referral,1055,239,52,22,22,19,14
+desktop,Taiwan,google,organic,1052,236,49,17,17,7,2
+mobile,United Kingdom,(direct),(none),1027,229,42,20,20,12,11
+mobile,Canada,<Other>,referral,1007,230,42,16,16,11,6
+desktop,France,(direct),(none),997,220,48,20,20,16,10
+desktop,United Kingdom,<Other>,<Other>,987,210,40,13,13,7,6
+desktop,Spain,(direct),(none),927,193,42,16,16,10,9
+desktop,Italy,google,organic,913,194,30,12,12,4,3
+mobile,France,google,organic,890,159,23,9,9,8,6
+mobile,Canada,shop.googlemerchandisestore.com,referral,873,213,53,29,29,21,15
+desktop,Germany,(direct),(none),870,171,25,12,12,8,6
+desktop,Japan,google,organic,853,163,29,13,13,9,8
+desktop,Canada,(data deleted),(data deleted),851,223,55,24,24,23,17
+mobile,India,(data deleted),(data deleted),848,210,67,32,32,25,18
+desktop,South Korea,google,organic,839,168,33,10,10,2,1
+mobile,Germany,google,organic,828,142,20,12,12,8,6
+mobile,China,google,organic,824,168,32,11,11,2,1
+desktop,Taiwan,(direct),(none),824,182,41,14,14,9,6
+desktop,India,google,cpc,809,146,31,11,11,9,7
+tablet,United States,(direct),(none),795,155,24,11,11,6,4
+desktop,Singapore,google,organic,792,188,36,15,15,10,7
+mobile,Spain,google,organic,790,165,31,19,19,10,6
+desktop,China,(direct),(none),786,168,39,13,13,5,3
+mobile,Taiwan,google,organic,775,162,27,9,9,5,4
+desktop,Netherlands,google,organic,765,151,24,7,7,2,1
+desktop,Canada,google,cpc,717,142,27,7,7,1,1
+mobile,Canada,(data deleted),(data deleted),688,184,63,27,27,23,21
+mobile,United Kingdom,<Other>,<Other>,669,145,30,14,14,7,5
+desktop,Brazil,google,organic,669,118,20,10,10,6,6
+desktop,Singapore,(direct),(none),668,159,35,15,15,11,8
+desktop,Italy,(direct),(none),665,146,26,10,10,4,3
+mobile,France,(direct),(none),653,135,15,7,7,2,2
+mobile,Italy,google,organic,646,135,25,14,14,11,9
+desktop,Turkey,google,organic,643,143,29,11,11,5,4
+mobile,Singapore,google,organic,626,133,19,4,4,2,2
+mobile,Japan,google,organic,612,124,28,10,10,7,4
+desktop,Australia,google,organic,610,129,30,13,13,11,6
+desktop,United Kingdom,<Other>,referral,606,116,21,9,9,4,4
+desktop,Japan,(direct),(none),606,135,28,11,11,7,6
+desktop,South Korea,(direct),(none),604,124,25,13,13,7,7
+mobile,China,(direct),(none),600,110,17,6,6,1,1
+desktop,France,<Other>,<Other>,595,123,24,10,10,8,6
+desktop,(not set),google,organic,594,116,15,6,6,3,2
+mobile,Spain,(direct),(none),594,116,24,11,11,6,5
+desktop,Indonesia,google,organic,588,116,19,6,6,3,1
+mobile,South Korea,google,organic,587,121,25,12,12,9,6
+mobile,India,google,cpc,586,130,23,6,6,4,2
+mobile,Germany,(direct),(none),577,117,27,11,11,7,5
+desktop,Mexico,google,organic,576,151,27,9,9,5,3
+desktop,Netherlands,(direct),(none),566,118,16,7,7,5,5
+desktop,Poland,google,organic,558,120,20,10,10,8,6
+desktop,China,<Other>,<Other>,551,106,31,14,14,9,8
+desktop,Spain,<Other>,<Other>,547,112,23,4,4,3,1
+tablet,United States,<Other>,<Other>,544,122,29,10,10,4,3
+mobile,Taiwan,(direct),(none),540,118,26,10,10,9,7
+desktop,Taiwan,<Other>,<Other>,531,102,15,5,5,3,2
+desktop,India,<Other>,organic,529,106,22,9,9,6,3
+desktop,Germany,<Other>,<Other>,521,104,17,3,3,2,2
+mobile,Netherlands,google,organic,494,105,16,6,6,5,4
+desktop,United Kingdom,shop.googlemerchandisestore.com,referral,492,96,17,10,10,6,5
+desktop,Turkey,(direct),(none),488,111,20,8,8,4,3
+desktop,Indonesia,(direct),(none),476,100,20,5,5,2,1
+desktop,Brazil,(direct),(none),476,89,21,9,9,3,3
+mobile,Japan,(direct),(none),469,96,18,4,4,4,3
+mobile,Turkey,google,organic,468,86,17,8,8,5,5
+mobile,Singapore,(direct),(none),460,93,15,5,5,2,1
+mobile,Italy,(direct),(none),455,97,19,6,6,2,2
+mobile,Brazil,google,organic,440,84,22,14,14,8,7
+mobile,Canada,google,cpc,433,81,16,7,7,5,3
+desktop,Canada,<Other>,organic,432,80,19,10,10,7,7
+desktop,Russia,google,organic,430,90,12,2,2,2,2
+desktop,Australia,(direct),(none),421,95,21,9,9,6,2
+desktop,France,<Other>,referral,420,97,25,10,10,8,7
+desktop,Hong Kong,google,organic,419,96,12,4,4,1,1
+mobile,Poland,google,organic,418,88,19,11,11,4,2
+mobile,Australia,google,organic,417,89,18,4,4,3,2
+mobile,United Kingdom,<Other>,referral,414,84,13,4,4,3,2
+desktop,Poland,(direct),(none),413,85,24,12,12,11,8
+desktop,Singapore,<Other>,<Other>,410,84,16,4,4,2,0
+desktop,Italy,<Other>,<Other>,405,85,20,7,7,2,0
+desktop,Japan,<Other>,<Other>,402,76,12,9,9,4,2
+mobile,Indonesia,google,organic,401,83,19,5,5,5,4
+desktop,Mexico,(direct),(none),400,82,17,3,3,2,1
+mobile,South Korea,(direct),(none),399,77,18,8,8,4,3
+desktop,Spain,<Other>,referral,392,72,13,4,4,2,2
+desktop,United Kingdom,(data deleted),(data deleted),390,86,23,10,10,9,7
+desktop,(not set),(direct),(none),387,87,24,5,5,1,0
+desktop,Ireland,google,organic,387,94,18,7,7,3,3
+mobile,Spain,<Other>,<Other>,385,79,20,8,8,5,4
+desktop,Germany,<Other>,referral,383,76,18,11,11,9,6
+mobile,Germany,<Other>,<Other>,382,72,18,3,3,2,2
+desktop,South Korea,<Other>,<Other>,381,65,12,4,4,1,1
+mobile,Netherlands,(direct),(none),380,77,19,5,5,2,2
+mobile,Mexico,google,organic,378,73,16,8,8,6,4
+mobile,China,<Other>,<Other>,376,77,14,7,7,6,5
+mobile,France,<Other>,<Other>,376,82,19,2,2,1,1
+mobile,India,<Other>,organic,376,88,19,7,7,6,5
+mobile,Taiwan,<Other>,<Other>,372,79,13,6,6,4,2
+desktop,Malaysia,google,organic,362,84,17,6,6,4,3
+desktop,Switzerland,google,organic,356,79,17,7,7,7,3
+mobile,United Kingdom,shop.googlemerchandisestore.com,referral,347,86,25,10,10,9,7
+desktop,China,<Other>,referral,342,75,9,7,7,4,4
+desktop,France,shop.googlemerchandisestore.com,referral,337,77,18,9,9,7,7
+mobile,Turkey,(direct),(none),336,72,10,3,3,3,2
+desktop,Taiwan,<Other>,referral,333,75,12,4,4,3,2
+mobile,(not set),google,organic,327,62,10,5,5,4,2
+tablet,United States,<Other>,referral,327,68,16,3,3,3,3
+desktop,Israel,google,organic,325,64,13,2,2,0,0
+desktop,Brazil,<Other>,<Other>,323,68,11,3,3,1,1
+desktop,Australia,<Other>,<Other>,323,61,11,8,8,6,4
+desktop,Sweden,google,organic,321,69,12,6,6,4,2
+desktop,Netherlands,<Other>,<Other>,319,76,18,7,7,3,1
+mobile,Canada,<Other>,organic,319,67,19,9,9,2,1
+desktop,Spain,shop.googlemerchandisestore.com,referral,318,75,13,8,8,6,5
+mobile,Brazil,(direct),(none),318,73,17,10,10,8,5
+desktop,Philippines,google,organic,316,67,12,6,6,5,3
+desktop,Hong Kong,(direct),(none),309,74,12,5,5,3,3
+desktop,Ireland,(direct),(none),304,69,12,8,8,6,4
+desktop,Russia,(direct),(none),302,69,14,2,2,1,1
+desktop,Turkey,<Other>,<Other>,298,52,12,5,5,4,2
+desktop,Peru,google,organic,293,66,7,4,4,2,2
+mobile,United Kingdom,(data deleted),(data deleted),292,84,21,6,6,3,2
+mobile,Japan,<Other>,<Other>,291,72,7,3,3,1,1
+desktop,Colombia,google,organic,291,61,12,6,6,3,2
+desktop,Germany,shop.googlemerchandisestore.com,referral,289,65,13,6,6,4,3
+desktop,China,shop.googlemerchandisestore.com,referral,286,83,18,6,6,4,4
+mobile,Russia,google,organic,285,64,12,2,2,2,2
+desktop,Portugal,google,organic,285,42,4,2,2,2,2
+desktop,Italy,<Other>,referral,283,63,9,3,3,1,1
+mobile,Italy,<Other>,<Other>,282,59,7,5,5,3,2
+desktop,Pakistan,google,organic,280,59,10,4,4,3,2
+desktop,United Kingdom,google,cpc,278,47,6,2,2,1,1
+desktop,Indonesia,<Other>,<Other>,275,52,6,2,2,1,1
+mobile,Spain,<Other>,referral,274,42,6,3,3,2,2
+desktop,Switzerland,(direct),(none),274,53,13,5,5,3,3
+desktop,Vietnam,google,organic,274,66,7,1,1,1,1
+desktop,Thailand,google,organic,273,52,1,0,0,0,0
+mobile,Ireland,google,organic,272,56,15,4,4,4,4
+mobile,Poland,(direct),(none),272,57,12,7,7,5,3
+mobile,South Korea,<Other>,<Other>,271,57,9,2,2,1,1
+tablet,United States,shop.googlemerchandisestore.com,referral,269,67,16,8,8,5,5
+mobile,Australia,(direct),(none),268,49,7,2,2,1,1
+mobile,Singapore,<Other>,<Other>,267,49,6,3,3,2,2
+mobile,France,<Other>,referral,267,62,10,3,3,0,0
+mobile,Hong Kong,google,organic,267,56,6,2,2,1,1
+mobile,Indonesia,(direct),(none),266,49,5,3,3,2,1
+desktop,Taiwan,shop.googlemerchandisestore.com,referral,265,57,15,6,6,4,3
+desktop,Belgium,google,organic,264,68,15,3,3,0,0
+mobile,Mexico,(direct),(none),261,55,13,6,6,1,1
+desktop,Italy,shop.googlemerchandisestore.com,referral,257,75,14,4,4,3,2
+desktop,Poland,<Other>,<Other>,255,45,12,8,8,5,4
+desktop,Ukraine,google,organic,254,41,9,1,1,0,0
+desktop,South Korea,<Other>,referral,253,58,14,4,4,4,1
+desktop,Singapore,<Other>,referral,252,49,11,7,7,6,6
+mobile,(not set),(direct),(none),250,48,6,4,4,3,3
+mobile,Malaysia,google,organic,250,45,14,6,6,3,2
+desktop,Spain,(data deleted),(data deleted),249,64,22,10,10,7,6
+desktop,Mexico,<Other>,<Other>,245,50,13,5,5,4,4
+desktop,France,(data deleted),(data deleted),245,53,20,13,13,11,9
+desktop,Sweden,(direct),(none),237,54,9,3,3,2,2
+desktop,Germany,(data deleted),(data deleted),237,49,11,6,6,5,3
+mobile,Germany,<Other>,referral,236,42,7,2,2,2,1
+desktop,Malaysia,(direct),(none),235,53,14,2,2,2,2
+desktop,Israel,(direct),(none),234,44,7,3,3,2,2
+tablet,India,google,organic,234,42,4,1,1,1,1
+desktop,Japan,<Other>,referral,233,53,10,5,5,3,3
+mobile,Sweden,google,organic,232,63,13,6,6,5,4
+desktop,Colombia,(direct),(none),230,36,14,5,5,4,2
+desktop,(not set),<Other>,<Other>,230,57,10,3,3,1,0
+desktop,China,(data deleted),(data deleted),229,66,27,12,12,12,7
+desktop,Thailand,(direct),(none),228,48,12,7,7,4,4
+mobile,Switzerland,google,organic,225,46,8,2,2,0,0
+mobile,Peru,google,organic,225,57,12,3,3,3,2
+mobile,Taiwan,<Other>,referral,225,53,10,3,3,3,3
+desktop,South Korea,shop.googlemerchandisestore.com,referral,225,53,11,6,6,5,4
+desktop,Greece,google,organic,224,47,5,1,1,1,1
+mobile,Spain,shop.googlemerchandisestore.com,referral,223,46,10,5,5,5,4
+desktop,Peru,(direct),(none),223,55,10,4,4,3,0
+mobile,Netherlands,<Other>,<Other>,221,40,4,2,2,1,1
+mobile,China,<Other>,referral,220,51,9,2,2,1,1
+desktop,Singapore,shop.googlemerchandisestore.com,referral,219,43,10,3,3,1,0
+desktop,Belgium,(direct),(none),215,48,14,4,4,2,0
+desktop,United Arab Emirates,google,organic,215,43,3,2,2,1,1
+desktop,Brazil,<Other>,referral,214,36,8,2,2,0,0
+mobile,Turkey,<Other>,<Other>,214,44,8,4,4,3,2
+mobile,Colombia,google,organic,214,49,10,3,3,1,1
+desktop,France,google,cpc,213,47,7,2,2,1,1
+desktop,Pakistan,(direct),(none),213,44,6,3,3,1,0
+mobile,Russia,(direct),(none),212,53,8,3,3,3,3
+desktop,Portugal,(direct),(none),211,41,7,2,2,1,1
+desktop,Philippines,(direct),(none),211,34,11,3,3,2,1
+mobile,Pakistan,google,organic,211,40,9,5,5,4,3
+mobile,Hong Kong,(direct),(none),210,50,5,2,2,0,0
+mobile,Germany,shop.googlemerchandisestore.com,referral,210,47,15,4,4,2,0
+desktop,Netherlands,<Other>,referral,208,54,10,6,6,4,2
+desktop,Russia,<Other>,<Other>,207,53,10,2,2,1,0
+mobile,Philippines,google,organic,206,45,6,2,2,1,1
+mobile,Israel,google,organic,206,42,5,3,3,2,1
+desktop,Taiwan,(data deleted),(data deleted),205,45,10,7,7,5,4
+desktop,Vietnam,(direct),(none),204,38,2,1,1,0,0
+tablet,United States,(data deleted),(data deleted),201,54,10,5,5,4,3
+mobile,Brazil,<Other>,<Other>,200,39,8,1,1,0,0
+mobile,Thailand,google,organic,199,40,8,2,2,1,1
+desktop,Japan,shop.googlemerchandisestore.com,referral,199,42,14,3,3,3,1
+mobile,France,shop.googlemerchandisestore.com,referral,197,39,10,3,3,2,2
+mobile,Italy,<Other>,referral,197,47,10,4,4,3,2
+mobile,China,shop.googlemerchandisestore.com,referral,196,51,16,6,6,5,4
+mobile,South Korea,<Other>,referral,196,39,8,3,3,2,2
+desktop,United Kingdom,<Other>,organic,195,41,7,3,3,3,2
+mobile,Taiwan,shop.googlemerchandisestore.com,referral,195,42,11,3,3,3,3
+desktop,Ireland,<Other>,<Other>,194,43,8,1,1,0,0
+desktop,Indonesia,<Other>,referral,194,36,8,2,2,2,2
+tablet,India,(direct),(none),193,32,4,3,3,2,1
+mobile,Singapore,<Other>,referral,192,39,5,3,3,3,3
+mobile,United Kingdom,google,cpc,192,45,11,5,5,3,1
+mobile,Indonesia,<Other>,<Other>,191,43,4,2,2,0,0
+mobile,Ireland,(direct),(none),191,58,11,6,6,3,2
+desktop,Turkey,<Other>,referral,191,40,11,6,6,3,3
+mobile,Poland,<Other>,<Other>,190,40,4,4,4,2,1
+tablet,Canada,google,organic,189,43,11,3,3,2,1
+mobile,Belgium,google,organic,188,37,4,1,1,1,1
+desktop,Netherlands,shop.googlemerchandisestore.com,referral,187,40,10,3,3,2,2
+desktop,Australia,shop.googlemerchandisestore.com,referral,185,41,7,2,2,0,0
+mobile,Japan,<Other>,referral,184,42,7,2,2,2,2
+desktop,Australia,<Other>,referral,184,47,14,5,5,5,2
+desktop,Hong Kong,<Other>,<Other>,184,43,4,2,2,2,2
+mobile,Sweden,(direct),(none),183,46,10,4,4,3,2
+desktop,Denmark,google,organic,183,37,8,2,2,2,1
+desktop,Austria,google,organic,181,39,7,4,4,2,2
+desktop,Greece,(direct),(none),181,36,5,2,2,0,0
+mobile,Vietnam,google,organic,180,41,11,3,3,3,2
+mobile,Portugal,google,organic,179,40,8,3,3,3,2
+desktop,Poland,<Other>,referral,179,46,7,1,1,0,0
+mobile,Mexico,<Other>,<Other>,177,43,6,2,2,1,0
+mobile,Australia,<Other>,<Other>,177,35,1,1,1,0,0
+mobile,Switzerland,(direct),(none),177,43,9,4,4,3,3
+desktop,Ukraine,(direct),(none),176,40,11,4,4,3,1
+mobile,Malaysia,(direct),(none),176,28,6,0,0,0,0
+mobile,Philippines,(direct),(none),175,43,6,4,4,3,2
+desktop,Italy,(data deleted),(data deleted),175,50,20,9,9,4,3
+desktop,Turkey,shop.googlemerchandisestore.com,referral,175,36,9,3,3,3,2
+mobile,Greece,google,organic,175,32,11,4,4,2,2
+mobile,Japan,shop.googlemerchandisestore.com,referral,174,44,15,6,6,5,5
+mobile,France,(data deleted),(data deleted),173,31,8,2,2,2,2
+desktop,China,google,cpc,171,29,4,2,2,1,1
+desktop,Sweden,<Other>,<Other>,171,24,4,0,0,0,0
+mobile,Netherlands,<Other>,referral,167,40,8,4,4,3,3
+desktop,Romania,google,organic,167,33,4,0,0,0,0
+desktop,Mexico,<Other>,referral,166,30,6,2,2,0,0
+desktop,Singapore,(data deleted),(data deleted),165,44,12,3,3,3,2
+mobile,Germany,(data deleted),(data deleted),165,37,8,3,3,2,1
+tablet,United States,google,cpc,164,34,5,1,1,0,0
+desktop,Argentina,google,organic,164,32,7,1,1,0,0
+mobile,Italy,shop.googlemerchandisestore.com,referral,161,38,6,3,3,3,3
+desktop,(not set),<Other>,referral,160,36,9,4,4,4,2
+mobile,China,(data deleted),(data deleted),158,37,11,5,5,5,4
+desktop,Czechia,google,organic,157,35,6,4,4,4,2
+desktop,United Arab Emirates,(direct),(none),157,30,4,2,2,2,2
+desktop,Switzerland,<Other>,<Other>,156,35,7,2,2,0,0
+mobile,(not set),<Other>,<Other>,155,27,4,1,1,1,1
+mobile,Turkey,<Other>,referral,155,33,4,1,1,0,0
+mobile,Colombia,(direct),(none),155,33,4,2,2,2,1
+desktop,Taiwan,google,cpc,154,26,4,2,2,1,1
+mobile,United Arab Emirates,google,organic,154,25,4,1,1,1,1
+mobile,Thailand,(direct),(none),153,33,4,0,0,0,0
+desktop,Indonesia,shop.googlemerchandisestore.com,referral,152,37,6,3,3,3,1
+mobile,Ukraine,google,organic,151,31,5,1,1,1,1
+desktop,Malaysia,<Other>,<Other>,151,26,6,2,2,2,2
+mobile,Greece,(direct),(none),151,37,9,2,2,2,2
+desktop,Spain,google,cpc,151,43,8,4,4,2,2
+desktop,Brazil,shop.googlemerchandisestore.com,referral,150,39,4,2,2,2,1
+desktop,Philippines,<Other>,<Other>,150,35,6,4,4,3,1
+desktop,Mexico,shop.googlemerchandisestore.com,referral,149,45,10,2,2,2,2
+mobile,Pakistan,(direct),(none),147,30,4,0,0,0,0
+desktop,Poland,shop.googlemerchandisestore.com,referral,147,25,5,2,2,2,2
+desktop,Japan,(data deleted),(data deleted),146,38,8,3,3,3,3
+desktop,Netherlands,(data deleted),(data deleted),146,42,14,7,7,6,4
+mobile,South Korea,shop.googlemerchandisestore.com,referral,146,27,6,3,3,3,3
+mobile,Belgium,(direct),(none),146,29,3,2,2,0,0
+desktop,Israel,<Other>,<Other>,145,18,4,2,2,1,0
+desktop,Germany,google,cpc,144,33,4,3,3,2,2
+mobile,Taiwan,(data deleted),(data deleted),144,43,11,8,8,7,5
+desktop,Portugal,<Other>,<Other>,143,25,2,0,0,0,0
+mobile,Singapore,shop.googlemerchandisestore.com,referral,143,31,4,1,1,1,0
+desktop,South Korea,(data deleted),(data deleted),143,33,11,6,6,3,2
+mobile,Netherlands,shop.googlemerchandisestore.com,referral,140,36,9,2,2,2,2
+mobile,Portugal,(direct),(none),140,28,4,2,2,1,1
+desktop,Indonesia,(data deleted),(data deleted),139,33,4,4,4,4,2
+mobile,Denmark,google,organic,139,31,7,3,3,3,2
+desktop,Saudi Arabia,google,organic,139,33,5,2,2,2,2
+mobile,Russia,<Other>,<Other>,138,24,4,1,1,0,0
+desktop,Egypt,google,organic,137,32,2,0,0,0,0
+mobile,Sweden,<Other>,<Other>,137,22,3,2,2,2,1
+desktop,Turkey,(data deleted),(data deleted),137,32,4,2,2,2,2
+mobile,Australia,<Other>,referral,136,29,4,1,1,1,1
+mobile,Israel,(direct),(none),136,28,10,6,6,4,2
+desktop,(not set),shop.googlemerchandisestore.com,referral,136,35,5,1,1,0,0
+mobile,Brazil,<Other>,referral,135,30,3,1,1,1,1
+mobile,Spain,(data deleted),(data deleted),135,31,8,6,6,5,4
+desktop,Russia,<Other>,referral,135,33,7,4,4,1,1
+desktop,Bangladesh,google,organic,134,22,3,1,1,1,1
+desktop,Denmark,(direct),(none),133,31,5,1,1,1,1
+desktop,Mexico,(data deleted),(data deleted),133,33,9,4,4,3,3
+desktop,Colombia,<Other>,<Other>,132,24,4,2,2,0,0
+mobile,Peru,(direct),(none),131,30,4,4,4,2,2
+desktop,Romania,(direct),(none),131,23,3,3,3,1,0
+desktop,Switzerland,<Other>,referral,130,26,5,2,2,2,0
+mobile,Vietnam,(direct),(none),130,20,1,0,0,0,0
+mobile,France,google,cpc,128,26,6,1,1,1,1
+desktop,Peru,<Other>,<Other>,128,19,8,3,3,2,2
+desktop,Pakistan,<Other>,<Other>,127,24,1,1,1,1,1
+mobile,Czechia,google,organic,127,29,11,6,6,6,2
+tablet,Canada,(direct),(none),125,35,7,1,1,1,1
+mobile,Taiwan,google,cpc,124,20,4,1,1,0,0
+desktop,Italy,google,cpc,123,27,4,2,2,1,1
+mobile,Turkey,shop.googlemerchandisestore.com,referral,122,33,9,5,5,4,4
+desktop,Vietnam,<Other>,<Other>,120,31,5,2,2,2,2
+tablet,India,<Other>,<Other>,120,28,6,1,1,1,1
+desktop,Czechia,(direct),(none),120,25,4,2,2,1,1
+mobile,Ukraine,(direct),(none),120,23,5,2,2,2,1
+desktop,Thailand,<Other>,<Other>,119,24,3,1,1,0,0
+mobile,Austria,google,organic,119,24,6,3,3,3,2
+mobile,Japan,(data deleted),(data deleted),119,37,7,1,1,1,0
+desktop,Australia,(data deleted),(data deleted),118,34,6,0,0,0,0
+desktop,France,<Other>,organic,118,29,5,2,2,1,1
+mobile,(not set),<Other>,referral,118,32,3,0,0,0,0
+mobile,Poland,<Other>,referral,118,21,4,1,1,1,0
+desktop,Singapore,google,cpc,117,34,11,3,3,0,0
+mobile,Argentina,google,organic,117,22,7,3,3,1,0
+mobile,Ireland,<Other>,<Other>,117,31,8,5,5,2,2
+desktop,Egypt,(direct),(none),116,23,3,1,1,0,0
+mobile,Spain,google,cpc,116,19,3,2,2,1,0
+mobile,Brazil,shop.googlemerchandisestore.com,referral,116,30,11,3,3,3,3
+desktop,Poland,(data deleted),(data deleted),115,25,9,3,3,3,1
+desktop,Brazil,(data deleted),(data deleted),115,24,6,2,2,2,2
+desktop,Chile,google,organic,115,16,2,2,2,2,1
+mobile,Colombia,<Other>,<Other>,114,27,9,2,2,2,2
+desktop,(not set),(data deleted),(data deleted),114,23,6,2,2,2,1
+mobile,Hong Kong,<Other>,<Other>,114,23,4,2,2,2,2
+desktop,Russia,shop.googlemerchandisestore.com,referral,114,31,6,3,3,3,2
+desktop,Hong Kong,<Other>,referral,114,24,6,1,1,0,0
+desktop,Argentina,(direct),(none),114,26,6,2,2,1,1
+mobile,Germany,google,cpc,114,19,0,0,0,0,0
+desktop,United States,<Other>,(data deleted),113,26,7,4,4,4,3
+desktop,Taiwan,<Other>,organic,112,25,3,0,0,0,0
+mobile,Poland,shop.googlemerchandisestore.com,referral,112,32,12,7,7,7,4
+tablet,United States,<Other>,organic,112,21,2,2,2,1,1
+mobile,United Kingdom,<Other>,organic,112,21,6,2,2,0,0
+desktop,Austria,(direct),(none),111,35,6,4,4,4,3
+desktop,Ukraine,<Other>,<Other>,111,19,4,2,2,1,0
+mobile,Mexico,<Other>,referral,111,17,2,0,0,0,0
+mobile,Italy,(data deleted),(data deleted),109,26,9,2,2,2,1
+desktop,Belgium,<Other>,<Other>,109,26,6,4,4,2,2
+desktop,Japan,google,cpc,109,23,2,1,1,1,0
+desktop,Hong Kong,shop.googlemerchandisestore.com,referral,108,28,7,1,1,0,0
+desktop,Sri Lanka,google,organic,108,24,4,1,1,1,0
+desktop,Sweden,<Other>,referral,108,26,5,3,3,3,2
+desktop,Israel,<Other>,referral,107,18,2,0,0,0,0
+desktop,Peru,<Other>,referral,107,22,6,3,3,2,2
+desktop,Spain,<Other>,organic,107,23,7,2,2,2,2
+desktop,Philippines,<Other>,referral,106,27,7,1,1,1,1
+mobile,Switzerland,<Other>,<Other>,106,18,3,2,2,1,1
+desktop,Bangladesh,(direct),(none),106,27,6,2,2,2,1
+mobile,Netherlands,(data deleted),(data deleted),105,38,7,2,2,2,2
+mobile,Peru,<Other>,<Other>,105,21,2,0,0,0,0
+desktop,Saudi Arabia,(direct),(none),103,22,5,2,2,1,0
+desktop,South Korea,google,cpc,103,16,1,1,1,0,0
+desktop,Malaysia,<Other>,referral,103,22,6,1,1,1,1
+desktop,South Africa,google,organic,103,22,3,2,2,1,1
+mobile,United Arab Emirates,(direct),(none),102,19,2,2,2,2,1
+mobile,Indonesia,<Other>,referral,102,15,3,2,2,2,2
+desktop,Sweden,shop.googlemerchandisestore.com,referral,102,23,6,0,0,0,0
+desktop,Ireland,<Other>,referral,102,24,2,0,0,0,0
+mobile,Russia,<Other>,referral,102,26,3,2,2,2,2
+mobile,Mexico,shop.googlemerchandisestore.com,referral,102,26,5,2,2,2,1
+mobile,Australia,shop.googlemerchandisestore.com,referral,101,20,7,4,4,4,4
+mobile,Romania,google,organic,101,21,5,1,1,1,1
+desktop,Ireland,shop.googlemerchandisestore.com,referral,100,14,2,1,1,1,1
+desktop,Germany,<Other>,organic,100,14,4,1,1,0,0
+mobile,Saudi Arabia,google,organic,99,16,2,0,0,0,0
+mobile,Pakistan,<Other>,<Other>,99,23,2,1,1,0,0
+desktop,Norway,google,organic,98,19,2,2,2,1,0
+mobile,Singapore,(data deleted),(data deleted),98,24,2,1,1,1,1
+mobile,Philippines,<Other>,<Other>,98,21,3,1,1,1,1
+desktop,United Arab Emirates,<Other>,<Other>,98,21,7,2,2,0,0
+mobile,Malaysia,<Other>,<Other>,98,20,2,0,0,0,0
+mobile,Bangladesh,google,organic,97,25,8,3,3,3,1
+tablet,United Kingdom,google,organic,97,18,3,2,2,2,1
+desktop,Switzerland,shop.googlemerchandisestore.com,referral,97,23,5,1,1,0,0
+mobile,Czechia,(direct),(none),97,16,5,2,2,1,1
+mobile,Indonesia,shop.googlemerchandisestore.com,referral,97,20,2,0,0,0,0
+desktop,Chile,(direct),(none),97,24,5,2,2,1,1
+desktop,Hungary,google,organic,97,18,4,1,1,1,0
+mobile,Brazil,(data deleted),(data deleted),96,22,8,5,5,3,2
+desktop,Colombia,<Other>,referral,96,16,2,0,0,0,0
+desktop,Portugal,<Other>,referral,96,23,5,0,0,0,0
+mobile,Thailand,<Other>,<Other>,96,18,4,2,2,1,1
+desktop,Austria,<Other>,<Other>,96,28,5,1,1,1,1
+mobile,Romania,(direct),(none),95,19,3,1,1,1,1
+desktop,Israel,shop.googlemerchandisestore.com,referral,94,20,3,2,2,1,1
+mobile,China,google,cpc,94,19,2,0,0,0,0
+mobile,Saudi Arabia,(direct),(none),94,17,3,0,0,0,0
+desktop,Sri Lanka,(direct),(none),93,17,3,2,2,1,1
+desktop,Finland,google,organic,93,22,4,1,1,0,0
+desktop,Netherlands,google,cpc,93,21,0,0,0,0,0
+desktop,Vietnam,<Other>,referral,93,23,4,0,0,0,0
+mobile,Turkey,(data deleted),(data deleted),93,24,2,2,2,1,1
+desktop,South Africa,(direct),(none),92,19,4,2,2,1,0
+desktop,Greece,<Other>,<Other>,91,24,3,1,1,1,1
+tablet,Canada,<Other>,<Other>,91,28,5,1,1,0,0
+mobile,Portugal,<Other>,<Other>,91,13,6,2,2,1,1
+mobile,Denmark,(direct),(none),90,16,4,2,2,2,1
+mobile,(not set),shop.googlemerchandisestore.com,referral,89,23,6,4,4,4,3
+desktop,Singapore,<Other>,organic,89,25,2,0,0,0,0
+desktop,Brazil,google,cpc,88,19,2,1,1,0,0
+mobile,Israel,<Other>,<Other>,88,11,2,0,0,0,0
+mobile,Greece,<Other>,<Other>,87,23,4,2,2,1,1
+mobile,South Korea,(data deleted),(data deleted),87,18,3,2,2,1,0
+mobile,Argentina,(direct),(none),86,12,4,3,3,1,1
+desktop,Pakistan,<Other>,referral,86,16,1,1,1,1,1
+mobile,Egypt,google,organic,85,15,4,2,2,2,0
+desktop,(not set),google,cpc,85,14,2,0,0,0,0
+desktop,Romania,<Other>,<Other>,85,16,1,0,0,0,0
+desktop,Hong Kong,(data deleted),(data deleted),85,22,9,4,4,3,1
+desktop,Russia,(data deleted),(data deleted),85,23,4,1,1,1,1
+mobile,Vietnam,<Other>,<Other>,84,15,3,2,2,1,0
+desktop,Thailand,<Other>,referral,83,19,3,3,3,2,1
+desktop,China,<Other>,organic,83,12,5,1,1,0,0
+mobile,Italy,google,cpc,82,15,2,1,1,0,0
+desktop,Czechia,<Other>,<Other>,82,15,4,2,2,1,1
+desktop,New Zealand,google,organic,82,21,3,0,0,0,0
+mobile,Japan,google,cpc,82,14,1,0,0,0,0
+desktop,South Korea,<Other>,organic,81,20,1,0,0,0,0
+mobile,Austria,(direct),(none),81,15,1,1,1,1,0
+mobile,South Africa,google,organic,81,16,5,1,1,0,0
+mobile,Singapore,google,cpc,81,14,2,0,0,0,0
+desktop,Slovakia,google,organic,81,15,0,0,0,0,0
+desktop,Belgium,<Other>,referral,81,15,5,2,2,2,1
+mobile,Australia,(data deleted),(data deleted),81,20,3,1,1,1,1
+desktop,Italy,<Other>,organic,80,14,5,0,0,0,0
+desktop,Nigeria,google,organic,80,11,1,0,0,0,0
+desktop,Vietnam,shop.googlemerchandisestore.com,referral,80,18,5,2,2,2,2
+desktop,Morocco,google,organic,80,10,3,0,0,0,0
+mobile,Sri Lanka,google,organic,79,17,9,5,5,2,2
+mobile,Brazil,google,cpc,79,18,5,4,4,2,1
+desktop,Malaysia,shop.googlemerchandisestore.com,referral,78,12,3,0,0,0,0
+mobile,Russia,shop.googlemerchandisestore.com,referral,77,19,3,2,2,2,2
+desktop,Mexico,google,cpc,77,22,1,0,0,0,0
+mobile,France,<Other>,organic,77,11,4,0,0,0,0
+mobile,Sweden,<Other>,referral,76,20,4,0,0,0,0
+desktop,Vietnam,(data deleted),(data deleted),76,32,8,3,3,3,3
+desktop,Peru,shop.googlemerchandisestore.com,referral,76,17,3,2,2,1,0
+mobile,Taiwan,<Other>,organic,76,13,2,0,0,0,0
+desktop,Ireland,(data deleted),(data deleted),76,22,4,1,1,0,0
+desktop,Philippines,shop.googlemerchandisestore.com,referral,76,17,3,1,1,1,0
+mobile,Turkey,google,cpc,75,14,1,0,0,0,0
+mobile,Indonesia,(data deleted),(data deleted),75,18,4,2,2,2,1
+desktop,Japan,<Other>,organic,75,19,2,1,1,1,1
+desktop,Indonesia,google,cpc,75,10,2,0,0,0,0
+desktop,Finland,(direct),(none),75,10,1,0,0,0,0
+tablet,India,shop.googlemerchandisestore.com,referral,75,19,5,2,2,2,2
+mobile,Belgium,<Other>,<Other>,75,6,1,0,0,0,0
+desktop,Australia,google,cpc,74,21,6,3,3,1,1
+desktop,Peru,(data deleted),(data deleted),74,16,6,3,3,1,1
+mobile,Spain,<Other>,organic,74,16,2,1,1,1,1
+desktop,Poland,google,cpc,74,13,2,0,0,0,0
+mobile,Poland,(data deleted),(data deleted),74,26,4,2,2,2,1
+desktop,Norway,(direct),(none),74,17,6,2,2,0,0
+mobile,Ireland,<Other>,referral,74,20,2,1,1,1,1
+desktop,Belgium,shop.googlemerchandisestore.com,referral,74,11,3,1,1,0,0
+mobile,Chile,google,organic,73,12,1,0,0,0,0
+mobile,Finland,google,organic,73,15,2,1,1,1,1
+desktop,Croatia,google,organic,73,9,2,1,1,1,0
+mobile,South Korea,google,cpc,73,12,1,0,0,0,0
+mobile,Bangladesh,(direct),(none),72,16,5,2,2,1,0
+mobile,Ukraine,<Other>,<Other>,72,13,2,1,1,1,1
+desktop,Denmark,<Other>,<Other>,72,15,4,2,2,1,0
+mobile,Hong Kong,shop.googlemerchandisestore.com,referral,72,17,5,1,1,1,1
+desktop,Turkey,google,cpc,71,13,1,0,0,0,0
+desktop,Austria,<Other>,referral,71,18,7,2,2,2,2
+desktop,Colombia,shop.googlemerchandisestore.com,referral,71,17,2,2,2,2,1
+desktop,United Arab Emirates,<Other>,referral,71,20,5,1,1,1,1
+mobile,Sweden,shop.googlemerchandisestore.com,referral,71,20,7,4,4,4,2
+desktop,Portugal,shop.googlemerchandisestore.com,referral,70,20,2,1,1,0,0
+desktop,Nigeria,(direct),(none),70,12,2,1,1,1,0
+mobile,(not set),(data deleted),(data deleted),70,13,3,2,2,2,2
+desktop,Brazil,<Other>,organic,70,10,1,1,1,0,0
+desktop,New Zealand,(direct),(none),70,22,3,2,2,1,1
+desktop,Egypt,<Other>,<Other>,70,14,2,0,0,0,0
+mobile,United Arab Emirates,<Other>,<Other>,69,10,0,0,0,0,0
+mobile,Philippines,<Other>,referral,69,13,1,0,0,0,0
+mobile,Ireland,shop.googlemerchandisestore.com,referral,69,9,1,0,0,0,0
+desktop,Argentina,<Other>,<Other>,69,18,5,1,1,1,0
+desktop,Sri Lanka,<Other>,<Other>,69,14,5,0,0,0,0
+mobile,Norway,google,organic,68,15,3,1,1,0,0
+mobile,Hong Kong,<Other>,referral,68,11,2,0,0,0,0
+mobile,Morocco,google,organic,67,12,2,0,0,0,0
+desktop,Switzerland,(data deleted),(data deleted),67,17,4,3,3,3,3
+mobile,Peru,shop.googlemerchandisestore.com,referral,67,15,5,4,4,3,2
+desktop,Lithuania,google,organic,67,12,0,0,0,0,0
+desktop,Netherlands,<Other>,organic,67,9,1,0,0,0,0
+mobile,Malaysia,<Other>,referral,67,15,2,1,1,1,1
+desktop,Hungary,(direct),(none),65,13,2,0,0,0,0
+mobile,Malaysia,shop.googlemerchandisestore.com,referral,65,9,3,2,2,2,2
+desktop,Ukraine,<Other>,referral,65,12,3,1,1,1,0
+mobile,Netherlands,google,cpc,65,9,1,1,1,0,0
+mobile,Nigeria,google,organic,65,14,2,2,2,1,1
+mobile,Switzerland,<Other>,referral,65,11,1,0,0,0,0
+mobile,Colombia,<Other>,referral,64,12,2,1,1,1,1
+desktop,Thailand,shop.googlemerchandisestore.com,referral,64,13,2,0,0,0,0
+desktop,Croatia,(direct),(none),64,9,1,0,0,0,0
+desktop,Sweden,(data deleted),(data deleted),64,14,2,0,0,0,0
+desktop,Ukraine,shop.googlemerchandisestore.com,referral,64,16,6,2,2,1,1
+mobile,Germany,<Other>,organic,64,15,1,1,1,0,0
+desktop,Morocco,(direct),(none),64,10,3,1,1,1,1
+mobile,Slovakia,google,organic,64,12,3,0,0,0,0
+mobile,Bulgaria,google,organic,64,18,4,0,0,0,0
+mobile,Indonesia,google,cpc,63,17,1,0,0,0,0
+mobile,Greece,<Other>,referral,63,23,8,1,1,0,0
+mobile,Japan,<Other>,organic,63,21,2,2,2,0,0
+mobile,Mexico,(data deleted),(data deleted),63,9,2,2,2,2,1
+tablet,India,<Other>,referral,63,11,2,1,1,0,0
+mobile,Israel,<Other>,referral,63,13,1,0,0,0,0
+desktop,Ukraine,(data deleted),(data deleted),62,20,7,2,2,2,1
+mobile,Norway,(direct),(none),62,15,7,3,3,1,0
+desktop,Pakistan,shop.googlemerchandisestore.com,referral,61,13,4,2,2,2,1
+mobile,Netherlands,<Other>,organic,61,13,2,2,2,1,1
+mobile,Vietnam,<Other>,referral,61,10,2,0,0,0,0
+mobile,Belgium,<Other>,referral,61,11,3,2,2,1,1
+desktop,Bulgaria,google,organic,61,17,1,0,0,0,0
+mobile,Finland,(direct),(none),61,12,4,2,2,0,0
+desktop,Malaysia,google,cpc,60,13,2,1,1,1,1
+desktop,Slovakia,(direct),(none),60,12,2,0,0,0,0
+mobile,Australia,google,cpc,60,15,1,1,1,0,0
+mobile,Pakistan,<Other>,referral,60,17,4,2,2,1,1
+mobile,Mexico,google,cpc,60,7,2,1,1,0,0
+mobile,Thailand,<Other>,referral,60,10,1,0,0,0,0
+mobile,Peru,<Other>,referral,59,10,2,0,0,0,0
+desktop,Denmark,<Other>,referral,59,12,1,0,0,0,0
+mobile,South Africa,(direct),(none),58,17,2,1,1,1,1
+desktop,Serbia,google,organic,58,17,8,6,6,5,2
+desktop,Philippines,(data deleted),(data deleted),58,18,3,2,2,2,0
+desktop,Slovenia,google,organic,58,10,3,2,2,2,2
+desktop,Saudi Arabia,<Other>,<Other>,58,10,3,0,0,0,0
+mobile,China,<Other>,organic,58,18,2,0,0,0,0
+mobile,Denmark,<Other>,<Other>,57,13,4,3,3,0,0
+desktop,Bangladesh,<Other>,<Other>,57,10,1,0,0,0,0
+desktop,Portugal,(data deleted),(data deleted),57,11,3,2,2,2,1
+mobile,Sweden,(data deleted),(data deleted),57,15,4,1,1,1,1
+desktop,Australia,<Other>,organic,57,15,1,0,0,0,0
+desktop,Philippines,google,cpc,56,11,0,0,0,0,0
+desktop,Hong Kong,google,cpc,56,20,4,4,4,3,3
+mobile,Switzerland,shop.googlemerchandisestore.com,referral,56,13,2,2,2,0,0
+mobile,Sri Lanka,(direct),(none),56,14,4,0,0,0,0
+mobile,Romania,<Other>,<Other>,56,19,1,1,1,0,0
+mobile,Egypt,(direct),(none),56,10,1,1,1,1,0
+desktop,Colombia,(data deleted),(data deleted),56,14,6,4,4,4,4
+desktop,Malaysia,(data deleted),(data deleted),56,4,3,2,2,2,2
+desktop,Chile,<Other>,<Other>,55,13,2,0,0,0,0
+mobile,United States,<Other>,(data deleted),55,14,6,3,3,3,3
+mobile,Pakistan,shop.googlemerchandisestore.com,referral,55,12,1,0,0,0,0
+desktop,Vietnam,google,cpc,55,12,1,1,1,1,1
+desktop,Denmark,shop.googlemerchandisestore.com,referral,55,18,8,3,3,3,3
+desktop,Greece,<Other>,referral,55,16,4,1,1,1,1
+desktop,Norway,<Other>,<Other>,55,11,5,3,3,2,0
+desktop,Ecuador,google,organic,54,17,3,0,0,0,0
+desktop,United Arab Emirates,shop.googlemerchandisestore.com,referral,54,13,2,1,1,1,1
+tablet,United Kingdom,(direct),(none),54,15,2,1,1,0,0
+mobile,Philippines,shop.googlemerchandisestore.com,referral,54,16,1,1,1,1,0
+desktop,Turkey,<Other>,organic,54,10,3,0,0,0,0
+mobile,Croatia,google,organic,54,9,3,2,2,0,0
+desktop,Sweden,google,cpc,54,10,0,0,0,0,0
+mobile,Hungary,google,organic,54,13,3,0,0,0,0
+mobile,Colombia,shop.googlemerchandisestore.com,referral,54,16,3,0,0,0,0
+desktop,Russia,google,cpc,53,7,1,1,1,1,1
+mobile,Greece,shop.googlemerchandisestore.com,referral,53,12,1,0,0,0,0
+mobile,Vietnam,shop.googlemerchandisestore.com,referral,53,12,2,0,0,0,0
+desktop,Hungary,<Other>,<Other>,53,11,1,0,0,0,0
+mobile,Ukraine,shop.googlemerchandisestore.com,referral,53,9,1,0,0,0,0
+desktop,Dominican Republic,google,organic,53,16,6,1,1,1,1
+mobile,Poland,google,cpc,53,5,2,1,1,1,1
+mobile,Chile,(direct),(none),52,13,2,2,2,2,1
+desktop,South Africa,<Other>,<Other>,52,11,3,1,1,0,0
+desktop,Belgium,(data deleted),(data deleted),52,17,7,4,4,3,3
+mobile,Thailand,shop.googlemerchandisestore.com,referral,52,13,6,4,4,4,4
+desktop,Colombia,google,cpc,52,12,1,0,0,0,0
+desktop,Nigeria,<Other>,<Other>,52,7,0,0,0,0,0
+desktop,Argentina,<Other>,referral,51,9,2,0,0,0,0
+desktop,Ireland,google,cpc,51,14,4,2,2,1,0
+mobile,Hungary,(direct),(none),51,11,1,0,0,0,0
+desktop,Israel,(data deleted),(data deleted),51,15,6,4,4,4,3
+mobile,Israel,shop.googlemerchandisestore.com,referral,51,12,3,1,1,0,0
+tablet,India,(data deleted),(data deleted),51,14,2,1,1,1,0
+mobile,Portugal,<Other>,referral,51,13,1,0,0,0,0
+tablet,Spain,google,organic,51,13,0,0,0,0,0
+mobile,Portugal,shop.googlemerchandisestore.com,referral,50,6,0,0,0,0,0
+mobile,Italy,<Other>,organic,50,8,1,1,1,0,0
+mobile,Czechia,<Other>,<Other>,50,10,2,1,1,0,0
+desktop,Saudi Arabia,shop.googlemerchandisestore.com,referral,50,13,5,3,3,3,3
+mobile,Colombia,(data deleted),(data deleted),50,14,6,1,1,1,1
+mobile,Ireland,(data deleted),(data deleted),50,18,6,5,5,4,3
+desktop,United Arab Emirates,(data deleted),(data deleted),50,15,2,1,1,1,1
+desktop,Czechia,<Other>,referral,50,8,1,0,0,0,0
+tablet,China,google,organic,50,13,1,0,0,0,0
+desktop,Lithuania,(direct),(none),50,6,1,0,0,0,0
+mobile,Russia,(data deleted),(data deleted),49,14,2,1,1,1,1
+desktop,Finland,<Other>,<Other>,49,13,2,1,1,1,1
+tablet,Canada,<Other>,referral,49,12,2,1,1,1,1
+mobile,Turkey,<Other>,organic,49,7,1,0,0,0,0
+mobile,Sweden,google,cpc,49,6,1,0,0,0,0
+desktop,Bulgaria,(direct),(none),48,9,1,1,1,1,0
+mobile,Singapore,<Other>,organic,48,10,1,0,0,0,0
+desktop,Thailand,(data deleted),(data deleted),48,9,2,2,2,2,2
+desktop,Thailand,google,cpc,48,7,0,0,0,0,0
+desktop,Greece,shop.googlemerchandisestore.com,referral,48,12,2,2,2,1,1
+mobile,Hong Kong,(data deleted),(data deleted),48,11,4,2,2,1,1
+desktop,Poland,<Other>,organic,48,10,3,3,3,2,1
+desktop,Puerto Rico,google,organic,48,4,0,0,0,0,0
+desktop,Austria,shop.googlemerchandisestore.com,referral,48,17,4,0,0,0,0
+mobile,New Zealand,google,organic,47,11,1,0,0,0,0
+tablet,Germany,google,organic,47,10,2,1,1,1,1
+mobile,Croatia,(direct),(none),47,11,2,1,1,1,0
+mobile,Argentina,<Other>,<Other>,47,11,4,1,1,1,1
+mobile,South Korea,<Other>,organic,47,14,1,1,1,1,0
+desktop,Georgia,google,organic,47,4,0,0,0,0,0
+mobile,(not set),google,cpc,46,9,1,0,0,0,0
+desktop,Chile,shop.googlemerchandisestore.com,referral,46,17,3,0,0,0,0
+desktop,Switzerland,google,cpc,46,7,0,0,0,0,0
+desktop,Morocco,<Other>,<Other>,46,7,2,0,0,0,0
+desktop,New Zealand,<Other>,<Other>,45,7,1,0,0,0,0
+mobile,New Zealand,(direct),(none),45,10,2,1,1,1,1
+mobile,Thailand,(data deleted),(data deleted),45,12,5,4,4,4,3
+mobile,Nigeria,(direct),(none),45,10,1,1,1,0,0
+desktop,Pakistan,(data deleted),(data deleted),44,9,2,2,2,1,1
+desktop,Argentina,shop.googlemerchandisestore.com,referral,44,12,3,1,1,0,0
+mobile,Belgium,shop.googlemerchandisestore.com,referral,44,6,2,0,0,0,0
+desktop,Ireland,<Other>,organic,44,5,0,0,0,0,0
+mobile,Lithuania,google,organic,44,11,2,0,0,0,0
+desktop,Ecuador,(direct),(none),43,4,0,0,0,0,0
+desktop,Russia,<Other>,organic,43,13,4,3,3,3,2
+desktop,Indonesia,<Other>,organic,43,10,1,1,1,1,0
+tablet,Taiwan,google,organic,43,9,1,1,1,1,0
+mobile,Greece,(data deleted),(data deleted),43,6,3,0,0,0,0
+desktop,Egypt,<Other>,referral,43,17,2,0,0,0,0
+desktop,Slovakia,<Other>,<Other>,43,5,1,0,0,0,0
+tablet,France,(direct),(none),43,7,1,1,1,0,0
+mobile,Saudi Arabia,<Other>,<Other>,42,7,1,0,0,0,0
+desktop,Denmark,(data deleted),(data deleted),42,12,5,2,2,1,1
+mobile,Switzerland,(data deleted),(data deleted),42,8,0,0,0,0,0
+mobile,Egypt,<Other>,<Other>,42,3,0,0,0,0,0
+desktop,South Africa,<Other>,referral,42,6,0,0,0,0,0
+mobile,Bangladesh,<Other>,<Other>,42,6,2,2,2,1,1
+desktop,Romania,<Other>,referral,42,15,4,2,2,0,0
+mobile,Portugal,(data deleted),(data deleted),41,15,9,4,4,4,2
+mobile,Ukraine,<Other>,referral,41,6,1,1,1,0,0
+mobile,Peru,(data deleted),(data deleted),41,14,3,2,2,1,1
+mobile,Belgium,(data deleted),(data deleted),41,13,5,3,3,3,2
+mobile,Austria,<Other>,referral,41,2,1,1,1,1,0
+desktop,Belgium,google,cpc,40,10,1,1,1,1,0
+mobile,South Africa,<Other>,<Other>,40,10,1,0,0,0,0
+mobile,Kenya,google,organic,40,10,0,0,0,0,0
+mobile,Pakistan,(data deleted),(data deleted),40,9,3,0,0,0,0
+mobile,Hong Kong,google,cpc,40,9,2,0,0,0,0
+desktop,Peru,google,cpc,39,9,0,0,0,0,0
+desktop,Mexico,<Other>,organic,39,8,2,1,1,0,0
+mobile,Ecuador,google,organic,39,7,0,0,0,0,0
+mobile,Czechia,<Other>,referral,39,7,3,0,0,0,0
+mobile,United Arab Emirates,<Other>,referral,39,5,0,0,0,0,0
+tablet,China,(direct),(none),39,5,0,0,0,0,0
+desktop,Croatia,<Other>,<Other>,39,9,1,1,1,0,0
+tablet,Canada,shop.googlemerchandisestore.com,referral,39,9,1,0,0,0,0
+tablet,India,google,cpc,39,9,0,0,0,0,0
+tablet,Japan,google,organic,39,5,1,1,1,1,1
+mobile,Poland,<Other>,organic,38,6,1,0,0,0,0
+mobile,Morocco,<Other>,<Other>,38,10,3,1,1,0,0
+desktop,Hong Kong,<Other>,organic,38,8,2,0,0,0,0
+tablet,Spain,(direct),(none),38,7,1,1,1,1,1
+desktop,Ukraine,google,cpc,38,8,2,1,1,1,1
+desktop,Iraq,google,organic,38,10,2,0,0,0,0
+tablet,United Kingdom,<Other>,referral,38,5,2,0,0,0,0
+desktop,Greece,(data deleted),(data deleted),38,7,2,0,0,0,0
+tablet,France,google,organic,38,7,0,0,0,0,0
+mobile,Austria,<Other>,<Other>,38,13,0,0,0,0,0
+mobile,Czechia,shop.googlemerchandisestore.com,referral,38,13,3,2,2,2,1
+desktop,Kuwait,google,organic,37,10,1,1,1,0,0
+mobile,Morocco,(direct),(none),37,11,3,0,0,0,0
+desktop,Pakistan,google,cpc,37,2,0,0,0,0,0
+desktop,Algeria,google,organic,37,11,4,1,1,1,0
+mobile,Israel,(data deleted),(data deleted),37,3,1,0,0,0,0
+desktop,Egypt,(data deleted),(data deleted),37,5,3,2,2,2,2
+mobile,Nigeria,<Other>,<Other>,37,11,1,0,0,0,0
+desktop,Puerto Rico,(direct),(none),37,6,1,1,1,1,1
+mobile,Bulgaria,<Other>,<Other>,37,10,1,1,1,0,0
+mobile,Slovenia,google,organic,37,12,1,1,1,0,0
+desktop,Kazakhstan,google,organic,37,6,2,1,1,1,0
+desktop,Czechia,(data deleted),(data deleted),36,10,1,1,1,1,0
+desktop,Romania,shop.googlemerchandisestore.com,referral,36,7,1,1,1,1,1
+desktop,Austria,(data deleted),(data deleted),36,8,1,1,1,1,0
+mobile,Sri Lanka,<Other>,<Other>,36,11,3,1,1,0,0
+mobile,Malaysia,google,cpc,36,10,5,3,3,2,2
+desktop,Sweden,<Other>,organic,36,8,1,1,1,0,0
+tablet,United Kingdom,<Other>,<Other>,36,6,1,1,1,0,0
+desktop,Slovenia,(direct),(none),36,10,2,1,1,1,0
+desktop,Jordan,(direct),(none),36,6,1,0,0,0,0
+mobile,Switzerland,google,cpc,35,7,1,0,0,0,0
+tablet,Taiwan,(direct),(none),35,7,1,1,1,1,1
+mobile,Ireland,google,cpc,35,3,0,0,0,0,0
+desktop,Saudi Arabia,<Other>,referral,35,4,0,0,0,0,0
+desktop,Chile,<Other>,referral,35,5,1,0,0,0,0
+mobile,Malaysia,(data deleted),(data deleted),35,13,6,1,1,1,1
+desktop,Israel,google,cpc,35,4,1,0,0,0,0
+desktop,Belarus,google,organic,35,3,1,1,1,0,0
+desktop,Philippines,<Other>,organic,35,9,1,0,0,0,0
+desktop,Serbia,(direct),(none),35,6,1,0,0,0,0
+desktop,Sri Lanka,<Other>,referral,35,7,2,0,0,0,0
+mobile,Pakistan,google,cpc,35,6,1,0,0,0,0
+desktop,Greece,google,cpc,35,5,2,1,1,1,1
+desktop,Tunisia,google,organic,35,9,3,1,1,0,0
+mobile,Puerto Rico,google,organic,35,7,1,0,0,0,0
+desktop,Iraq,(direct),(none),35,12,3,2,2,1,1
+tablet,Germany,(direct),(none),34,8,2,0,0,0,0
+desktop,Jordan,google,organic,34,5,0,0,0,0,0
+mobile,Finland,<Other>,<Other>,34,6,1,0,0,0,0
+mobile,Czechia,(data deleted),(data deleted),34,7,5,3,3,2,1
+desktop,Chile,(data deleted),(data deleted),34,8,3,2,2,1,1
+tablet,South Korea,google,organic,34,5,3,2,2,1,0
+mobile,Denmark,shop.googlemerchandisestore.com,referral,34,9,0,0,0,0,0
+mobile,Argentina,shop.googlemerchandisestore.com,referral,34,7,3,1,1,0,0
+mobile,Philippines,(data deleted),(data deleted),34,8,3,1,1,0,0
+desktop,(not set),<Other>,organic,34,9,2,1,1,0,0
+desktop,Bangladesh,<Other>,referral,33,5,2,1,1,1,1
+mobile,Romania,<Other>,referral,33,11,2,0,0,0,0
+mobile,Thailand,google,cpc,33,11,2,1,1,0,0
+mobile,Kuwait,google,organic,33,5,0,0,0,0,0
+desktop,Egypt,shop.googlemerchandisestore.com,referral,33,9,1,0,0,0,0
+desktop,Nepal,google,organic,33,3,0,0,0,0,0
+desktop,Bangladesh,(data deleted),(data deleted),33,11,3,1,1,1,0
+desktop,Morocco,<Other>,referral,33,10,3,0,0,0,0
+desktop,North Macedonia,google,organic,33,8,1,0,0,0,0
+mobile,Russia,google,cpc,33,8,1,0,0,0,0
+mobile,Slovakia,(direct),(none),33,5,1,0,0,0,0
+mobile,New Zealand,<Other>,<Other>,32,6,1,0,0,0,0
+desktop,Colombia,<Other>,organic,32,8,2,1,1,0,0
+desktop,Pakistan,<Other>,organic,32,3,0,0,0,0,0
+tablet,Singapore,google,organic,32,7,3,1,1,1,0
+mobile,Norway,<Other>,<Other>,32,6,0,0,0,0,0
+desktop,Costa Rica,google,organic,32,8,2,1,1,1,1
+desktop,Kenya,(direct),(none),32,6,1,0,0,0,0
+desktop,Hungary,<Other>,referral,32,11,1,1,1,1,1
+mobile,Bulgaria,(direct),(none),32,6,1,0,0,0,0
+desktop,Kenya,google,organic,32,8,0,0,0,0,0
+mobile,Ireland,<Other>,organic,31,8,1,0,0,0,0
+desktop,Czechia,shop.googlemerchandisestore.com,referral,31,7,2,1,1,0,0
+mobile,Denmark,<Other>,referral,31,10,4,1,1,1,0
+desktop,Kazakhstan,(direct),(none),31,10,3,0,0,0,0
+desktop,Romania,google,cpc,31,2,0,0,0,0,0
+desktop,Belgium,<Other>,organic,31,6,3,0,0,0,0
+tablet,Italy,google,organic,31,9,1,0,0,0,0
+desktop,Uruguay,google,organic,31,7,3,2,2,2,1
+mobile,Colombia,google,cpc,31,6,1,1,1,1,0
+desktop,Portugal,google,cpc,30,5,2,0,0,0,0
+desktop,Finland,<Other>,referral,30,7,1,1,1,0,0
+mobile,Serbia,google,organic,30,6,0,0,0,0,0
+mobile,Australia,<Other>,organic,30,5,0,0,0,0,0
+mobile,Vietnam,(data deleted),(data deleted),30,13,3,1,1,0,0
+desktop,Romania,(data deleted),(data deleted),30,6,0,0,0,0,0
+tablet,Canada,(data deleted),(data deleted),30,6,0,0,0,0,0
+desktop,Israel,<Other>,organic,30,4,0,0,0,0,0
+tablet,Turkey,google,organic,29,4,0,0,0,0,0
+mobile,United Arab Emirates,shop.googlemerchandisestore.com,referral,29,5,1,0,0,0,0
+desktop,Dominican Republic,(direct),(none),29,5,4,0,0,0,0
+desktop,Latvia,google,organic,29,8,1,1,1,0,0
+desktop,Denmark,google,cpc,29,7,3,0,0,0,0
+mobile,(not set),<Other>,organic,29,4,3,0,0,0,0
+desktop,Palestine,google,organic,29,8,1,0,0,0,0
+tablet,Australia,(direct),(none),29,7,0,0,0,0,0
+desktop,Cambodia,google,organic,29,8,2,1,1,0,0
+mobile,Portugal,google,cpc,29,6,0,0,0,0,0
+mobile,Iraq,(direct),(none),29,11,0,0,0,0,0
+mobile,Ukraine,(data deleted),(data deleted),29,6,3,1,1,1,1
+mobile,Mexico,<Other>,organic,29,6,0,0,0,0,0
+desktop,Ecuador,<Other>,<Other>,28,6,1,0,0,0,0
+mobile,Israel,<Other>,organic,28,5,1,0,0,0,0
+mobile,Serbia,(direct),(none),28,8,2,1,1,0,0
+mobile,Argentina,<Other>,referral,28,5,0,0,0,0,0
+desktop,United Arab Emirates,google,cpc,28,5,0,0,0,0,0
+desktop,Ukraine,<Other>,organic,28,4,1,0,0,0,0
+mobile,Finland,<Other>,referral,28,9,4,0,0,0,0
+mobile,Chile,<Other>,<Other>,28,5,0,0,0,0,0
+mobile,Austria,shop.googlemerchandisestore.com,referral,28,6,2,1,1,1,0
+desktop,Saudi Arabia,(data deleted),(data deleted),27,3,1,0,0,0,0
+desktop,Hungary,(data deleted),(data deleted),27,7,4,1,1,0,0
+mobile,Israel,google,cpc,27,4,0,0,0,0,0
+tablet,Singapore,(direct),(none),27,4,2,2,2,2,1
+tablet,United Kingdom,shop.googlemerchandisestore.com,referral,27,12,1,1,1,1,1
+mobile,Hungary,<Other>,<Other>,27,10,2,1,1,0,0
+desktop,Bulgaria,<Other>,<Other>,27,7,0,0,0,0,0
+mobile,Egypt,shop.googlemerchandisestore.com,referral,27,9,2,2,2,0,0
+desktop,Portugal,<Other>,organic,27,4,1,0,0,0,0
+mobile,Austria,(data deleted),(data deleted),27,10,2,1,1,1,1
+desktop,Malaysia,<Other>,organic,27,5,0,0,0,0,0
+mobile,Algeria,(direct),(none),27,7,1,1,1,1,1
+mobile,Egypt,<Other>,referral,27,8,3,1,1,1,1
+desktop,Argentina,(data deleted),(data deleted),27,11,2,0,0,0,0
+desktop,Qatar,google,organic,27,6,2,1,1,0,0
+desktop,Switzerland,<Other>,organic,27,11,2,1,1,1,1
+desktop,Iceland,google,organic,26,8,1,0,0,0,0
+mobile,Indonesia,<Other>,organic,26,1,0,0,0,0,0
+mobile,Algeria,google,organic,26,8,4,2,2,1,0
+desktop,Qatar,(direct),(none),26,4,0,0,0,0,0
+desktop,Thailand,<Other>,organic,26,6,1,0,0,0,0
+mobile,Peru,google,cpc,26,5,2,0,0,0,0
+desktop,Slovenia,<Other>,<Other>,26,3,0,0,0,0,0
+desktop,Egypt,google,cpc,26,5,0,0,0,0,0
+mobile,Morocco,<Other>,referral,26,3,0,0,0,0,0
+desktop,Jamaica,google,organic,26,5,1,0,0,0,0
+desktop,Lebanon,google,organic,26,2,0,0,0,0,0
+desktop,Guatemala,google,organic,26,8,0,0,0,0,0
+desktop,Morocco,shop.googlemerchandisestore.com,referral,26,10,3,1,1,0,0
+desktop,Slovakia,shop.googlemerchandisestore.com,referral,26,7,0,0,0,0,0
+tablet,Australia,google,organic,26,4,0,0,0,0,0
+desktop,Iraq,<Other>,<Other>,25,9,1,1,1,1,1
+mobile,Bangladesh,shop.googlemerchandisestore.com,referral,25,3,1,1,1,1,0
+mobile,Slovenia,(direct),(none),25,8,4,1,1,1,0
+tablet,Netherlands,(direct),(none),25,5,2,2,2,2,1
+mobile,South Africa,<Other>,referral,25,4,2,1,1,1,0
+desktop,Uruguay,(direct),(none),25,6,1,1,1,0,0
+desktop,Lithuania,<Other>,referral,25,3,0,0,0,0,0
+desktop,Cambodia,(direct),(none),25,9,0,0,0,0,0
+mobile,Brazil,<Other>,organic,25,4,1,1,1,0,0
+desktop,New Zealand,<Other>,referral,25,5,3,2,2,1,1
+desktop,Estonia,google,organic,25,4,1,0,0,0,0
+desktop,Guatemala,(direct),(none),25,8,5,1,1,0,0
+mobile,Greece,google,cpc,25,6,1,1,1,1,0
+mobile,North Macedonia,google,organic,25,1,0,0,0,0,0
+mobile,Lithuania,(direct),(none),25,7,1,1,1,1,1
+mobile,Kenya,(direct),(none),25,5,0,0,0,0,0
+desktop,Croatia,<Other>,referral,25,4,0,0,0,0,0
+desktop,Myanmar (Burma),google,organic,25,3,0,0,0,0,0
+desktop,Lithuania,<Other>,<Other>,25,2,0,0,0,0,0
+tablet,Canada,google,cpc,24,4,1,1,1,1,1
+mobile,Thailand,<Other>,organic,24,5,0,0,0,0,0
+mobile,Saudi Arabia,shop.googlemerchandisestore.com,referral,24,8,1,0,0,0,0
+mobile,Norway,<Other>,referral,24,8,6,1,1,1,1
+mobile,Dominican Republic,(direct),(none),24,10,1,0,0,0,0
+tablet,Italy,(direct),(none),24,4,0,0,0,0,0
+desktop,South Africa,shop.googlemerchandisestore.com,referral,24,3,0,0,0,0,0
+mobile,Hong Kong,<Other>,organic,24,1,1,0,0,0,0
+desktop,Kuwait,(direct),(none),24,4,3,1,1,1,0
+desktop,Jordan,<Other>,<Other>,24,3,2,0,0,0,0
+desktop,Austria,google,cpc,24,3,0,0,0,0,0
+mobile,Kazakhstan,google,organic,24,3,1,1,1,1,1
+desktop,Norway,shop.googlemerchandisestore.com,referral,24,1,0,0,0,0,0
+mobile,United Arab Emirates,(data deleted),(data deleted),24,5,1,0,0,0,0
+desktop,Bangladesh,shop.googlemerchandisestore.com,referral,24,5,1,0,0,0,0
+mobile,Philippines,<Other>,organic,23,2,0,0,0,0,0
+desktop,Nigeria,shop.googlemerchandisestore.com,referral,23,7,2,1,1,1,1
+mobile,Vietnam,google,cpc,23,6,2,1,1,0,0
+mobile,Croatia,shop.googlemerchandisestore.com,referral,23,4,1,0,0,0,0
+mobile,Bangladesh,<Other>,referral,23,3,1,1,1,0,0
+desktop,Cyprus,(direct),(none),23,6,1,0,0,0,0
+desktop,Venezuela,google,organic,23,3,0,0,0,0,0
+desktop,Peru,<Other>,organic,23,5,1,0,0,0,0
+desktop,Tunisia,(direct),(none),23,9,1,1,1,1,1
+mobile,Hungary,<Other>,referral,22,6,0,0,0,0,0
+mobile,Pakistan,<Other>,organic,22,5,0,0,0,0,0
+mobile,Serbia,<Other>,<Other>,22,3,0,0,0,0,0
+desktop,Morocco,(data deleted),(data deleted),22,6,1,0,0,0,0
+mobile,Russia,<Other>,organic,22,6,1,1,1,1,1
+desktop,New Zealand,shop.googlemerchandisestore.com,referral,22,4,0,0,0,0,0
+desktop,Sri Lanka,shop.googlemerchandisestore.com,referral,22,5,2,1,1,0,0
+mobile,South Africa,shop.googlemerchandisestore.com,referral,22,3,0,0,0,0,0
+desktop,Bangladesh,google,cpc,22,6,3,1,1,1,1
+mobile,Dominican Republic,google,organic,22,2,0,0,0,0,0
+mobile,Azerbaijan,google,organic,22,4,1,0,0,0,0
+mobile,Ecuador,(direct),(none),22,6,2,1,1,1,1
+mobile,Puerto Rico,(direct),(none),22,4,0,0,0,0,0
+desktop,Saudi Arabia,google,cpc,22,7,1,1,1,1,1
+mobile,Costa Rica,google,organic,22,3,1,1,1,1,1
+mobile,Chile,(data deleted),(data deleted),22,4,0,0,0,0,0
+mobile,Slovakia,<Other>,<Other>,22,3,0,0,0,0,0
+desktop,El Salvador,google,organic,22,5,2,0,0,0,0
+mobile,Malaysia,<Other>,organic,22,7,2,0,0,0,0
+mobile,Nigeria,<Other>,referral,22,7,0,0,0,0,0
+desktop,Algeria,(direct),(none),22,6,3,3,3,3,1
+tablet,Canada,<Other>,organic,22,5,0,0,0,0,0
+desktop,Nigeria,<Other>,referral,21,4,1,1,1,1,1
+tablet,Philippines,google,organic,21,6,3,0,0,0,0
+desktop,Latvia,(direct),(none),21,3,0,0,0,0,0
+desktop,Argentina,google,cpc,21,4,1,1,1,1,1
+mobile,Philippines,google,cpc,21,5,1,0,0,0,0
+tablet,China,<Other>,<Other>,21,3,0,0,0,0,0
+mobile,Romania,(data deleted),(data deleted),21,6,2,0,0,0,0
+desktop,Palestine,(direct),(none),21,5,0,0,0,0,0
+desktop,Tunisia,<Other>,<Other>,21,3,1,0,0,0,0
+desktop,Lithuania,shop.googlemerchandisestore.com,referral,21,5,2,1,1,1,0
+mobile,Denmark,google,cpc,21,3,1,0,0,0,0
+desktop,Myanmar (Burma),(direct),(none),21,6,0,0,0,0,0
+mobile,Saudi Arabia,<Other>,referral,21,5,0,0,0,0,0
+mobile,Sweden,<Other>,organic,21,3,0,0,0,0,0
+mobile,Argentina,(data deleted),(data deleted),21,8,3,2,2,2,2
+desktop,Norway,(data deleted),(data deleted),21,6,0,0,0,0,0
+mobile,Slovenia,<Other>,<Other>,21,4,0,0,0,0,0
+mobile,Finland,shop.googlemerchandisestore.com,referral,21,4,2,1,1,1,1
+desktop,Finland,shop.googlemerchandisestore.com,referral,21,8,2,0,0,0,0
+mobile,Belarus,google,organic,20,7,2,2,2,0,0
+tablet,Spain,<Other>,<Other>,20,4,2,1,1,1,1
+mobile,Palestine,google,organic,20,3,1,1,1,0,0
+tablet,Poland,google,organic,20,5,0,0,0,0,0
+mobile,Belgium,google,cpc,20,2,0,0,0,0,0
+desktop,Hungary,shop.googlemerchandisestore.com,referral,20,8,2,2,2,2,0
+mobile,United Arab Emirates,google,cpc,20,4,0,0,0,0,0
+mobile,Ukraine,google,cpc,20,4,1,0,0,0,0
+desktop,South Africa,(data deleted),(data deleted),20,4,1,1,1,0,0
+desktop,Kenya,<Other>,<Other>,20,6,1,1,1,1,1
+desktop,Georgia,<Other>,<Other>,20,7,1,0,0,0,0
+mobile,Norway,shop.googlemerchandisestore.com,referral,20,4,1,1,1,1,1
+mobile,Czechia,google,cpc,20,1,0,0,0,0,0
+mobile,Argentina,google,cpc,20,2,1,1,1,1,1
+mobile,Egypt,(data deleted),(data deleted),20,4,2,1,1,1,1
+tablet,Brazil,google,organic,20,5,1,0,0,0,0
+desktop,Malta,google,organic,20,5,1,1,1,1,1
+mobile,Chile,shop.googlemerchandisestore.com,referral,20,2,0,0,0,0,0
+mobile,Nepal,google,organic,20,1,0,0,0,0,0
+mobile,El Salvador,(direct),(none),20,3,1,0,0,0,0
+mobile,Slovakia,<Other>,referral,20,3,0,0,0,0,0
+mobile,Romania,shop.googlemerchandisestore.com,referral,20,3,1,0,0,0,0
+desktop,Slovakia,<Other>,referral,20,1,0,0,0,0,0
+desktop,North Macedonia,(direct),(none),20,4,2,1,1,1,1
+desktop,Algeria,<Other>,<Other>,20,7,0,0,0,0,0
+mobile,Croatia,<Other>,referral,20,2,0,0,0,0,0
+mobile,Nigeria,shop.googlemerchandisestore.com,referral,20,8,2,0,0,0,0
+desktop,Norway,<Other>,referral,19,1,0,0,0,0,0
+desktop,North Macedonia,<Other>,<Other>,19,2,0,0,0,0,0
+mobile,Morocco,shop.googlemerchandisestore.com,referral,19,2,0,0,0,0,0
+desktop,Paraguay,google,organic,19,3,1,0,0,0,0
+mobile,Albania,google,organic,19,3,0,0,0,0,0
+desktop,Oman,google,organic,19,4,2,0,0,0,0
+desktop,Argentina,<Other>,organic,19,4,1,0,0,0,0
+mobile,Austria,google,cpc,19,4,1,0,0,0,0
+desktop,Serbia,shop.googlemerchandisestore.com,referral,19,5,0,0,0,0,0
+desktop,Czechia,google,cpc,19,1,1,1,1,1,1
+mobile,Croatia,<Other>,<Other>,19,6,1,1,1,1,0
+desktop,Venezuela,(direct),(none),19,5,0,0,0,0,0
+tablet,Japan,(direct),(none),19,2,1,0,0,0,0
+mobile,Venezuela,google,organic,19,3,0,0,0,0,0
+mobile,Jordan,google,organic,19,4,1,1,1,1,1
+desktop,Costa Rica,(direct),(none),19,4,1,0,0,0,0
+mobile,Tunisia,google,organic,19,7,2,0,0,0,0
+mobile,Iraq,<Other>,<Other>,19,0,0,0,0,0,0
+desktop,Kazakhstan,<Other>,<Other>,19,3,1,0,0,0,0
+tablet,Italy,<Other>,<Other>,19,4,0,0,0,0,0
+desktop,Ecuador,<Other>,referral,19,2,0,0,0,0,0
+tablet,Germany,<Other>,<Other>,19,4,1,0,0,0,0
+tablet,Netherlands,google,organic,19,4,1,0,0,0,0
+desktop,Serbia,<Other>,referral,19,2,0,0,0,0,0
+tablet,(not set),google,organic,19,4,1,1,1,0,0
+mobile,Peru,<Other>,organic,19,3,1,0,0,0,0
+tablet,Brazil,(direct),(none),19,6,1,1,1,1,1
+mobile,Lithuania,<Other>,<Other>,19,6,0,0,0,0,0
+mobile,Bulgaria,<Other>,referral,19,3,0,0,0,0,0
+mobile,Finland,google,cpc,19,5,1,1,1,0,0
+desktop,Serbia,<Other>,<Other>,19,4,0,0,0,0,0
+mobile,Chile,<Other>,referral,18,4,1,1,1,0,0
+mobile,Lebanon,google,organic,18,2,0,0,0,0,0
+mobile,Cyprus,google,organic,18,3,0,0,0,0,0
+mobile,Hungary,shop.googlemerchandisestore.com,referral,18,3,0,0,0,0,0
+mobile,Uruguay,google,organic,18,6,2,1,1,1,1
+desktop,Georgia,(direct),(none),18,2,0,0,0,0,0
+mobile,Colombia,<Other>,organic,18,5,1,0,0,0,0
+mobile,Romania,google,cpc,18,3,0,0,0,0,0
+desktop,Azerbaijan,google,organic,18,5,3,0,0,0,0
+tablet,Indonesia,google,organic,18,4,1,0,0,0,0
+desktop,Bulgaria,shop.googlemerchandisestore.com,referral,18,1,0,0,0,0,0
+desktop,Azerbaijan,(direct),(none),18,2,0,0,0,0,0
+desktop,Bulgaria,<Other>,referral,18,5,1,1,1,1,0
+desktop,Croatia,shop.googlemerchandisestore.com,referral,18,4,0,0,0,0,0
+desktop,Algeria,<Other>,referral,18,4,1,1,1,0,0
+mobile,Ecuador,<Other>,<Other>,18,6,0,0,0,0,0
+desktop,Kuwait,<Other>,<Other>,18,6,1,1,1,1,1
+tablet,Ireland,google,organic,18,3,1,0,0,0,0
+mobile,El Salvador,google,organic,18,5,1,0,0,0,0
+desktop,Albania,google,organic,18,5,1,1,1,0,0
+tablet,United Kingdom,(data deleted),(data deleted),18,4,1,1,1,1,1
+tablet,France,<Other>,<Other>,18,4,1,0,0,0,0
+desktop,Sri Lanka,(data deleted),(data deleted),18,4,0,0,0,0,0
+desktop,Vietnam,<Other>,organic,18,6,1,0,0,0,0
+tablet,Japan,<Other>,<Other>,17,2,0,0,0,0,0
+mobile,Ecuador,shop.googlemerchandisestore.com,referral,17,3,1,1,1,1,0
+mobile,Macao,google,organic,17,4,0,0,0,0,0
+desktop,Dominican Republic,<Other>,<Other>,17,2,0,0,0,0,0
+mobile,Jordan,(direct),(none),17,3,1,1,1,1,1
+tablet,Mexico,google,organic,17,5,2,1,1,1,0
+desktop,Cambodia,<Other>,referral,17,10,1,1,1,0,0
+desktop,Dominican Republic,<Other>,referral,17,7,2,1,1,1,0
+mobile,Sri Lanka,shop.googlemerchandisestore.com,referral,17,5,0,0,0,0,0
+mobile,Finland,(data deleted),(data deleted),17,5,1,1,1,1,1
+desktop,Morocco,google,cpc,17,0,0,0,0,0,0
+desktop,Canada,<Other>,(data deleted),17,7,0,0,0,0,0
+desktop,Puerto Rico,shop.googlemerchandisestore.com,referral,17,3,1,0,0,0,0
+tablet,Malaysia,google,organic,17,5,0,0,0,0,0
+desktop,Nigeria,(data deleted),(data deleted),17,3,1,1,1,0,0
+tablet,South Korea,(direct),(none),17,7,2,0,0,0,0
+mobile,Costa Rica,<Other>,<Other>,17,2,1,1,1,1,0
+tablet,Russia,google,organic,17,3,0,0,0,0,0
+tablet,Brazil,<Other>,<Other>,17,4,1,0,0,0,0
+desktop,Puerto Rico,<Other>,<Other>,17,4,4,1,1,1,1
+mobile,Tunisia,(direct),(none),17,3,0,0,0,0,0
+desktop,Mongolia,(direct),(none),16,4,1,1,1,0,0
+desktop,Lithuania,(data deleted),(data deleted),16,5,1,0,0,0,0
+tablet,Singapore,<Other>,<Other>,16,2,1,1,1,0,0
+desktop,Belarus,(direct),(none),16,4,2,0,0,0,0
+desktop,Lebanon,<Other>,<Other>,16,1,0,0,0,0,0
+mobile,Sri Lanka,<Other>,referral,16,3,0,0,0,0,0
+desktop,Estonia,(direct),(none),16,5,0,0,0,0,0
+tablet,Indonesia,<Other>,<Other>,16,3,0,0,0,0,0
+mobile,Iraq,google,organic,16,4,2,0,0,0,0
+tablet,South Korea,<Other>,referral,16,3,0,0,0,0,0
+mobile,Mongolia,google,organic,16,2,1,0,0,0,0
+tablet,India,<Other>,organic,16,6,0,0,0,0,0
+tablet,Portugal,google,organic,16,0,0,0,0,0,0
+desktop,New Zealand,(data deleted),(data deleted),16,3,0,0,0,0,0
+mobile,Bangladesh,google,cpc,16,1,1,0,0,0,0
+desktop,Latvia,<Other>,<Other>,16,2,0,0,0,0,0
+desktop,Czechia,<Other>,organic,16,2,0,0,0,0,0
+desktop,Croatia,(data deleted),(data deleted),16,7,3,3,3,3,1
+desktop,Denmark,<Other>,organic,16,4,0,0,0,0,0
+mobile,Bangladesh,(data deleted),(data deleted),16,5,2,0,0,0,0
+tablet,Poland,(direct),(none),16,2,0,0,0,0,0
+tablet,Hong Kong,google,organic,16,2,0,0,0,0,0
+desktop,Chile,google,cpc,16,3,1,0,0,0,0
+mobile,Ghana,(direct),(none),15,3,0,0,0,0,0
+mobile,Panama,google,organic,15,3,0,0,0,0,0
+mobile,Saudi Arabia,(data deleted),(data deleted),15,4,1,0,0,0,0
+desktop,Azerbaijan,<Other>,<Other>,15,3,1,1,1,0,0
+desktop,Sri Lanka,google,cpc,15,3,1,0,0,0,0
+desktop,Chile,<Other>,organic,15,3,0,0,0,0,0
+mobile,Cambodia,google,organic,15,4,0,0,0,0,0
+mobile,Guatemala,google,organic,15,6,0,0,0,0,0
+mobile,Belgium,<Other>,organic,15,3,0,0,0,0,0
+desktop,Jamaica,(direct),(none),15,4,1,0,0,0,0
+mobile,Costa Rica,(direct),(none),15,1,1,1,1,1,1
+mobile,Bulgaria,shop.googlemerchandisestore.com,referral,15,3,1,1,1,1,1
+mobile,Bosnia & Herzegovina,google,organic,15,2,0,0,0,0,0
+mobile,Greece,<Other>,organic,15,2,1,1,1,1,1
+mobile,Nigeria,(data deleted),(data deleted),15,2,1,0,0,0,0
+tablet,(not set),(direct),(none),15,3,1,0,0,0,0
+desktop,Bolivia,(direct),(none),15,3,1,0,0,0,0
+desktop,Finland,(data deleted),(data deleted),15,3,2,1,1,1,1
+mobile,Palestine,(direct),(none),15,5,2,0,0,0,0
+mobile,Puerto Rico,<Other>,<Other>,15,3,1,1,1,0,0
+desktop,Bahrain,google,organic,15,1,0,0,0,0,0
+tablet,Germany,<Other>,referral,15,0,0,0,0,0,0
+tablet,Turkey,(direct),(none),15,5,1,0,0,0,0
+mobile,Qatar,(direct),(none),15,3,1,0,0,0,0
+tablet,China,shop.googlemerchandisestore.com,referral,15,6,2,1,1,0,0
+mobile,Kazakhstan,<Other>,<Other>,15,4,0,0,0,0,0
+mobile,New Zealand,(data deleted),(data deleted),15,5,2,1,1,0,0
+tablet,Taiwan,<Other>,<Other>,15,2,0,0,0,0,0
+mobile,Croatia,(data deleted),(data deleted),15,2,1,1,1,1,0
+tablet,Mexico,(direct),(none),15,3,2,1,1,1,1
+mobile,India,<Other>,(data deleted),14,2,0,0,0,0,0
+mobile,Vietnam,<Other>,organic,14,3,0,0,0,0,0
+mobile,New Zealand,<Other>,referral,14,4,1,0,0,0,0
+mobile,Kuwait,(direct),(none),14,4,1,1,1,0,0
+desktop,Jordan,<Other>,referral,14,3,0,0,0,0,0
+mobile,Hungary,(data deleted),(data deleted),14,2,1,0,0,0,0
+tablet,China,<Other>,referral,14,5,1,1,1,1,1
+mobile,Switzerland,<Other>,organic,14,1,0,0,0,0,0
+mobile,Nepal,(direct),(none),14,3,0,0,0,0,0
+mobile,Denmark,(data deleted),(data deleted),14,7,2,1,1,1,0
+mobile,Latvia,google,organic,14,2,0,0,0,0,0
+mobile,Nepal,<Other>,<Other>,14,2,0,0,0,0,0
+desktop,Kosovo,(direct),(none),14,2,0,0,0,0,0
+desktop,Qatar,<Other>,<Other>,14,3,2,0,0,0,0
+tablet,Switzerland,google,organic,14,1,0,0,0,0,0
+tablet,Australia,<Other>,<Other>,14,4,1,0,0,0,0
+mobile,Venezuela,<Other>,<Other>,14,3,1,1,1,0,0
+mobile,Guatemala,(direct),(none),14,4,2,1,1,1,0
+desktop,Estonia,<Other>,<Other>,14,4,0,0,0,0,0
+mobile,Kazakhstan,(direct),(none),14,4,0,0,0,0,0
+desktop,Qatar,shop.googlemerchandisestore.com,referral,14,6,2,0,0,0,0
+desktop,Lebanon,(direct),(none),14,3,0,0,0,0,0
+desktop,Nepal,(direct),(none),14,4,0,0,0,0,0
+mobile,Georgia,google,organic,14,2,1,0,0,0,0
+mobile,Lebanon,(direct),(none),14,2,0,0,0,0,0
+desktop,Greece,<Other>,organic,14,5,2,1,1,1,1
+desktop,South Africa,<Other>,organic,14,2,0,0,0,0,0
+desktop,Bahamas,google,organic,14,5,1,1,1,1,1
+mobile,Qatar,google,organic,14,4,1,0,0,0,0
+tablet,France,<Other>,referral,13,1,0,0,0,0,0
+mobile,Bolivia,(direct),(none),13,2,1,1,1,1,1
+tablet,Italy,<Other>,referral,13,3,0,0,0,0,0
+desktop,North Macedonia,<Other>,referral,13,0,0,0,0,0,0
+desktop,Kazakhstan,<Other>,referral,13,1,1,0,0,0,0
+mobile,Slovakia,shop.googlemerchandisestore.com,referral,13,2,0,0,0,0,0
+desktop,Kosovo,google,organic,13,3,0,0,0,0,0
+desktop,Costa Rica,<Other>,<Other>,13,2,0,0,0,0,0
+mobile,Ukraine,<Other>,organic,13,1,0,0,0,0,0
+mobile,Portugal,<Other>,organic,13,1,0,0,0,0,0
+desktop,Uruguay,<Other>,<Other>,13,1,0,0,0,0,0
+desktop,Finland,google,cpc,13,3,0,0,0,0,0
+desktop,Bosnia & Herzegovina,google,organic,13,2,0,0,0,0,0
+tablet,Colombia,google,organic,13,2,0,0,0,0,0
+tablet,United Kingdom,google,cpc,13,5,2,1,1,1,0
+desktop,Panama,google,organic,13,4,0,0,0,0,0
+mobile,Sri Lanka,google,cpc,13,3,2,0,0,0,0
+desktop,Bulgaria,(data deleted),(data deleted),13,3,1,1,1,1,1
+desktop,Hungary,google,cpc,13,3,1,0,0,0,0
+desktop,Norway,google,cpc,13,2,1,0,0,0,0
+tablet,Belgium,google,organic,13,2,0,0,0,0,0
+desktop,Panama,(direct),(none),13,5,3,0,0,0,0
+tablet,Japan,shop.googlemerchandisestore.com,referral,13,3,1,0,0,0,0
+desktop,Iceland,(direct),(none),13,3,0,0,0,0,0
+tablet,Indonesia,(direct),(none),13,1,1,0,0,0,0
+tablet,Portugal,(direct),(none),13,0,0,0,0,0,0
+tablet,Italy,shop.googlemerchandisestore.com,referral,13,6,1,1,1,0,0
+desktop,Puerto Rico,<Other>,referral,12,2,1,1,1,0,0
+tablet,Colombia,(direct),(none),12,1,0,0,0,0,0
+desktop,Slovakia,(data deleted),(data deleted),12,1,1,0,0,0,0
+desktop,Mongolia,google,organic,12,1,0,0,0,0,0
+mobile,Dominican Republic,shop.googlemerchandisestore.com,referral,12,0,0,0,0,0,0
+mobile,Romania,<Other>,organic,12,3,0,0,0,0,0
+mobile,Jordan,<Other>,<Other>,12,4,0,0,0,0,0
+mobile,Czechia,<Other>,organic,12,0,0,0,0,0,0
+tablet,Russia,(direct),(none),12,1,1,0,0,0,0
+desktop,Kenya,(data deleted),(data deleted),12,1,0,0,0,0,0
+desktop,Kuwait,<Other>,referral,12,3,0,0,0,0,0
+desktop,Iraq,(data deleted),(data deleted),12,3,2,1,1,1,1
+desktop,United Arab Emirates,<Other>,organic,12,2,0,0,0,0,0
+desktop,Armenia,google,organic,12,3,0,0,0,0,0
+tablet,Thailand,google,organic,12,5,1,0,0,0,0
+mobile,Venezuela,(direct),(none),12,2,1,1,1,0,0
+mobile,Slovakia,(data deleted),(data deleted),12,4,2,0,0,0,0
+mobile,Kuwait,<Other>,referral,12,5,2,0,0,0,0
+desktop,Ecuador,shop.googlemerchandisestore.com,referral,12,2,0,0,0,0,0
+mobile,Myanmar (Burma),(direct),(none),12,2,0,0,0,0,0
+mobile,Algeria,<Other>,<Other>,12,3,0,0,0,0,0
+tablet,Sweden,google,organic,12,3,1,1,1,1,0
+desktop,El Salvador,(data deleted),(data deleted),12,2,1,1,1,1,1
+desktop,Ghana,google,organic,12,2,1,1,1,0,0
+desktop,Bulgaria,google,cpc,12,4,1,0,0,0,0
+desktop,El Salvador,(direct),(none),12,2,1,0,0,0,0
+desktop,Cyprus,google,organic,12,2,1,1,1,1,1
+mobile,Sri Lanka,(data deleted),(data deleted),12,5,3,1,1,1,1
+desktop,Belarus,<Other>,<Other>,12,7,1,0,0,0,0
+mobile,Armenia,google,organic,12,5,0,0,0,0,0
+desktop,Iraq,<Other>,referral,12,7,4,1,1,1,1
+desktop,India,<Other>,(data deleted),12,3,0,0,0,0,0
+tablet,Mexico,(data deleted),(data deleted),11,3,2,0,0,0,0
+mobile,Serbia,<Other>,referral,11,3,0,0,0,0,0
+mobile,Iceland,(direct),(none),11,2,1,0,0,0,0
+tablet,Greece,google,organic,11,0,0,0,0,0,0
+mobile,Bulgaria,(data deleted),(data deleted),11,2,1,0,0,0,0
+desktop,Slovakia,google,cpc,11,4,0,0,0,0,0
+mobile,Cyprus,(direct),(none),11,2,1,1,1,1,1
+desktop,Malta,(direct),(none),11,3,1,1,1,1,1
+tablet,Poland,<Other>,<Other>,11,2,1,0,0,0,0
+desktop,Serbia,google,cpc,11,3,0,0,0,0,0
+mobile,Chile,google,cpc,11,1,0,0,0,0,0
+desktop,Uruguay,(data deleted),(data deleted),11,5,1,1,1,1,0
+mobile,Saudi Arabia,google,cpc,11,4,2,0,0,0,0
+mobile,Lithuania,(data deleted),(data deleted),11,3,0,0,0,0,0
+desktop,Hungary,<Other>,organic,11,1,0,0,0,0,0
+tablet,Taiwan,shop.googlemerchandisestore.com,referral,11,6,1,0,0,0,0
+mobile,Iraq,<Other>,referral,11,4,0,0,0,0,0
+desktop,Macao,google,organic,11,2,0,0,0,0,0
+desktop,Cambodia,<Other>,<Other>,11,2,0,0,0,0,0
+mobile,Myanmar (Burma),google,organic,11,3,1,0,0,0,0
+tablet,Argentina,google,organic,11,2,0,0,0,0,0
+desktop,Venezuela,(data deleted),(data deleted),11,1,0,0,0,0,0
+mobile,Luxembourg,(direct),(none),11,5,4,2,2,2,1
+desktop,Kazakhstan,shop.googlemerchandisestore.com,referral,11,2,0,0,0,0,0
+desktop,Serbia,(data deleted),(data deleted),11,3,0,0,0,0,0
+mobile,Armenia,(direct),(none),11,4,1,1,1,1,1
+mobile,Estonia,google,organic,11,0,0,0,0,0,0
+desktop,Austria,<Other>,organic,11,2,0,0,0,0,0
+desktop,Uruguay,<Other>,referral,11,1,1,0,0,0,0
+desktop,New Zealand,<Other>,organic,11,3,0,0,0,0,0
+desktop,Trinidad & Tobago,<Other>,<Other>,11,4,0,0,0,0,0
+tablet,France,shop.googlemerchandisestore.com,referral,11,3,1,1,1,0,0
+desktop,Oman,(direct),(none),11,0,0,0,0,0,0
+desktop,Slovenia,<Other>,referral,11,1,0,0,0,0,0
+mobile,Norway,(data deleted),(data deleted),11,1,0,0,0,0,0
+mobile,Kenya,<Other>,<Other>,11,2,0,0,0,0,0
+tablet,Peru,(direct),(none),11,2,0,0,0,0,0
+mobile,Azerbaijan,(direct),(none),11,3,2,0,0,0,0
+mobile,Mongolia,(direct),(none),11,2,0,0,0,0,0
+desktop,Kuwait,shop.googlemerchandisestore.com,referral,11,2,0,0,0,0,0
+mobile,Tunisia,<Other>,<Other>,11,3,1,0,0,0,0
+desktop,Azerbaijan,<Other>,referral,10,0,0,0,0,0,0
+desktop,Belarus,shop.googlemerchandisestore.com,referral,10,2,1,0,0,0,0
+mobile,Belarus,(direct),(none),10,1,0,0,0,0,0
+desktop,Honduras,<Other>,<Other>,10,4,0,0,0,0,0
+mobile,Dominican Republic,<Other>,<Other>,10,3,0,0,0,0,0
+mobile,Jamaica,google,organic,10,1,0,0,0,0,0
+desktop,El Salvador,<Other>,<Other>,10,2,1,1,1,1,1
+mobile,Luxembourg,google,organic,10,4,2,2,2,1,0
+desktop,Nepal,<Other>,<Other>,10,2,0,0,0,0,0
+desktop,Albania,(direct),(none),10,2,0,0,0,0,0
+mobile,South Africa,(data deleted),(data deleted),10,0,0,0,0,0,0
+tablet,Ireland,<Other>,<Other>,10,2,0,0,0,0,0
+desktop,Panama,<Other>,referral,10,1,1,0,0,0,0
+desktop,Algeria,google,cpc,10,4,0,0,0,0,0
+mobile,Bosnia & Herzegovina,<Other>,<Other>,10,1,0,0,0,0,0
+mobile,Sri Lanka,<Other>,organic,10,5,0,0,0,0,0
+desktop,Morocco,<Other>,organic,10,2,0,0,0,0,0
+mobile,Morocco,google,cpc,10,1,0,0,0,0,0
+desktop,Finland,<Other>,organic,10,3,1,1,1,1,1
+mobile,Honduras,(direct),(none),10,2,0,0,0,0,0
+desktop,Bolivia,<Other>,<Other>,10,0,0,0,0,0,0
+desktop,Bangladesh,<Other>,organic,10,3,1,0,0,0,0
+desktop,Ghana,(direct),(none),10,2,0,0,0,0,0
+mobile,Latvia,<Other>,<Other>,10,2,0,0,0,0,0
+mobile,Cambodia,(direct),(none),10,3,0,0,0,0,0
+desktop,Ecuador,(data deleted),(data deleted),10,5,1,0,0,0,0
+mobile,Armenia,shop.googlemerchandisestore.com,referral,10,3,0,0,0,0,0
+desktop,Dominican Republic,shop.googlemerchandisestore.com,referral,10,2,1,0,0,0,0
+mobile,Norway,google,cpc,10,4,0,0,0,0,0
+desktop,Romania,<Other>,organic,10,2,0,0,0,0,0
+mobile,Denmark,<Other>,organic,10,3,1,0,0,0,0
+desktop,Trinidad & Tobago,(direct),(none),10,1,0,0,0,0,0
+tablet,Spain,(data deleted),(data deleted),10,1,0,0,0,0,0
+mobile,North Macedonia,(direct),(none),10,3,1,0,0,0,0
+mobile,Trinidad & Tobago,google,organic,10,2,1,0,0,0,0
+tablet,China,(data deleted),(data deleted),10,2,1,1,1,1,1
+mobile,Lithuania,<Other>,referral,10,4,0,0,0,0,0
+mobile,Croatia,google,cpc,10,1,1,0,0,0,0
+desktop,Slovenia,shop.googlemerchandisestore.com,referral,10,4,2,0,0,0,0
+mobile,Argentina,<Other>,organic,10,2,0,0,0,0,0
+tablet,Philippines,<Other>,<Other>,10,0,0,0,0,0,0
+desktop,Kenya,google,cpc,10,1,0,0,0,0,0
+tablet,Germany,shop.googlemerchandisestore.com,referral,10,1,0,0,0,0,0
+desktop,Bolivia,google,organic,10,1,0,0,0,0,0
+tablet,Indonesia,<Other>,referral,10,2,1,1,1,1,0
+mobile,Belarus,shop.googlemerchandisestore.com,referral,10,0,0,0,0,0,0
+tablet,Poland,<Other>,referral,9,0,0,0,0,0,0
+tablet,Vietnam,<Other>,<Other>,9,3,0,0,0,0,0
+tablet,Netherlands,<Other>,referral,9,2,1,1,1,1,1
+desktop,New Zealand,google,cpc,9,2,1,0,0,0,0
+mobile,El Salvador,(data deleted),(data deleted),9,3,0,0,0,0,0
+desktop,Cyprus,<Other>,<Other>,9,2,0,0,0,0,0
+tablet,Ireland,(direct),(none),9,3,1,0,0,0,0
+mobile,South Africa,google,cpc,9,0,0,0,0,0,0
+mobile,Uruguay,(direct),(none),9,2,0,0,0,0,0
+desktop,Lithuania,google,cpc,9,0,0,0,0,0,0
+tablet,(not set),<Other>,<Other>,9,3,0,0,0,0,0
+mobile,Hungary,google,cpc,9,2,1,0,0,0,0
+desktop,Costa Rica,<Other>,referral,9,3,0,0,0,0,0
+mobile,Uruguay,<Other>,referral,9,2,1,1,1,1,1
+desktop,Honduras,(direct),(none),9,3,0,0,0,0,0
+mobile,Latvia,<Other>,referral,9,0,0,0,0,0,0
+desktop,Algeria,shop.googlemerchandisestore.com,referral,9,1,0,0,0,0,0
+desktop,Latvia,shop.googlemerchandisestore.com,referral,9,2,0,0,0,0,0
+tablet,Netherlands,<Other>,<Other>,9,3,1,1,1,1,1
+tablet,France,google,cpc,9,2,1,1,1,0,0
+tablet,Ukraine,(direct),(none),9,3,0,0,0,0,0
+tablet,Japan,<Other>,referral,9,1,1,0,0,0,0
+mobile,United Arab Emirates,<Other>,organic,9,1,0,0,0,0,0
+mobile,Oman,(direct),(none),9,2,0,0,0,0,0
+mobile,Macao,(direct),(none),9,2,1,0,0,0,0
+tablet,Spain,google,cpc,9,2,0,0,0,0,0
+tablet,Switzerland,<Other>,<Other>,9,1,0,0,0,0,0
+tablet,Spain,<Other>,referral,9,0,0,0,0,0,0
+desktop,Trinidad & Tobago,google,organic,9,0,0,0,0,0,0
+tablet,Spain,shop.googlemerchandisestore.com,referral,9,2,0,0,0,0,0
+mobile,Morocco,(data deleted),(data deleted),9,4,1,0,0,0,0
+desktop,Georgia,<Other>,referral,9,4,1,0,0,0,0
+desktop,Jordan,shop.googlemerchandisestore.com,referral,9,1,0,0,0,0,0
+desktop,Mongolia,(data deleted),(data deleted),9,4,2,0,0,0,0
+tablet,United Kingdom,<Other>,organic,9,5,2,0,0,0,0
+desktop,Paraguay,(direct),(none),9,4,1,0,0,0,0
+mobile,Ecuador,google,cpc,9,1,0,0,0,0,0
+tablet,Malaysia,(direct),(none),9,1,0,0,0,0,0
+desktop,Bosnia & Herzegovina,(direct),(none),9,1,0,0,0,0,0
+desktop,Ecuador,google,cpc,9,2,0,0,0,0,0
+tablet,Taiwan,<Other>,referral,9,2,1,0,0,0,0
+tablet,Pakistan,google,organic,9,1,0,0,0,0,0
+desktop,Algeria,(data deleted),(data deleted),9,2,1,1,1,0,0
+desktop,Tunisia,<Other>,referral,9,0,0,0,0,0,0
+mobile,Jamaica,(direct),(none),9,3,0,0,0,0,0
+desktop,Jordan,(data deleted),(data deleted),9,1,0,0,0,0,0
+mobile,Slovenia,shop.googlemerchandisestore.com,referral,9,2,0,0,0,0,0
+mobile,Myanmar (Burma),<Other>,<Other>,9,2,0,0,0,0,0
+tablet,Romania,(direct),(none),9,4,2,0,0,0,0
+desktop,El Salvador,<Other>,referral,9,2,1,1,1,1,1
+tablet,Singapore,<Other>,referral,9,3,1,0,0,0,0
+tablet,Peru,google,organic,9,2,0,0,0,0,0
+desktop,Bahrain,(data deleted),(data deleted),9,4,2,0,0,0,0
+mobile,Iceland,google,organic,9,4,3,1,1,1,1
+mobile,New Zealand,shop.googlemerchandisestore.com,referral,9,4,1,1,1,0,0
+tablet,Netherlands,shop.googlemerchandisestore.com,referral,9,2,1,1,1,1,0
+mobile,Canada,<Other>,(data deleted),9,1,0,0,0,0,0
+tablet,South Korea,<Other>,<Other>,9,0,0,0,0,0,0
+mobile,Tunisia,(data deleted),(data deleted),9,3,0,0,0,0,0
+mobile,Georgia,<Other>,referral,9,1,0,0,0,0,0
+mobile,Latvia,(direct),(none),9,2,1,0,0,0,0
+desktop,Nigeria,google,cpc,9,1,0,0,0,0,0
+mobile,Georgia,(direct),(none),8,1,0,0,0,0,0
+mobile,Finland,<Other>,organic,8,1,0,0,0,0,0
+mobile,Estonia,(direct),(none),8,1,0,0,0,0,0
+mobile,Costa Rica,<Other>,referral,8,3,0,0,0,0,0
+mobile,Azerbaijan,<Other>,<Other>,8,2,0,0,0,0,0
+desktop,Armenia,(direct),(none),8,2,0,0,0,0,0
+mobile,Georgia,<Other>,<Other>,8,1,1,0,0,0,0
+mobile,Ghana,google,organic,8,2,2,0,0,0,0
+tablet,Sweden,(direct),(none),8,3,0,0,0,0,0
+desktop,Cyprus,<Other>,referral,8,2,0,0,0,0,0
+tablet,Russia,<Other>,<Other>,8,0,0,0,0,0,0
+desktop,Egypt,<Other>,organic,8,0,0,0,0,0,0
+desktop,Mongolia,<Other>,<Other>,8,2,1,0,0,0,0
+mobile,Puerto Rico,shop.googlemerchandisestore.com,referral,8,4,2,1,1,0,0
+tablet,Spain,<Other>,organic,8,3,0,0,0,0,0
+desktop,South Africa,google,cpc,8,0,0,0,0,0,0
+mobile,Bulgaria,google,cpc,8,2,1,0,0,0,0
+desktop,Nigeria,<Other>,organic,8,1,1,1,1,1,1
+mobile,Slovenia,<Other>,referral,8,0,0,0,0,0,0
+desktop,Cambodia,(data deleted),(data deleted),8,1,0,0,0,0,0
+mobile,Kuwait,(data deleted),(data deleted),8,2,0,0,0,0,0
+mobile,Palestine,<Other>,<Other>,8,2,0,0,0,0,0
+desktop,Estonia,<Other>,referral,8,2,1,0,0,0,0
+mobile,Kuwait,<Other>,<Other>,8,1,1,1,1,1,0
+desktop,Iraq,shop.googlemerchandisestore.com,referral,8,1,0,0,0,0,0
+desktop,Slovakia,<Other>,organic,8,1,1,0,0,0,0
+tablet,Austria,google,organic,8,3,1,1,1,1,1
+mobile,Hungary,<Other>,organic,8,1,0,0,0,0,0
+tablet,Singapore,shop.googlemerchandisestore.com,referral,8,2,0,0,0,0,0
+tablet,Czechia,(direct),(none),8,1,0,0,0,0,0
+mobile,Bosnia & Herzegovina,(direct),(none),8,3,2,2,2,2,1
+desktop,Kenya,shop.googlemerchandisestore.com,referral,8,1,0,0,0,0,0
+mobile,Uruguay,<Other>,<Other>,8,3,0,0,0,0,0
+tablet,Greece,(data deleted),(data deleted),8,1,0,0,0,0,0
+mobile,Slovakia,<Other>,organic,8,2,0,0,0,0,0
+mobile,Algeria,<Other>,referral,8,3,2,1,1,1,0
+desktop,Kazakhstan,(data deleted),(data deleted),8,2,0,0,0,0,0
+tablet,Mexico,<Other>,referral,8,1,0,0,0,0,0
+desktop,Myanmar (Burma),<Other>,referral,8,3,0,0,0,0,0
+tablet,Vietnam,google,organic,8,0,0,0,0,0,0
+mobile,Guatemala,(data deleted),(data deleted),8,3,2,0,0,0,0
+desktop,Palestine,<Other>,<Other>,8,1,0,0,0,0,0
+desktop,Jamaica,<Other>,referral,8,0,0,0,0,0,0
+desktop,Tunisia,shop.googlemerchandisestore.com,referral,8,1,0,0,0,0,0
+desktop,Iraq,google,cpc,8,2,0,0,0,0,0
+tablet,Germany,(data deleted),(data deleted),8,0,0,0,0,0,0
+mobile,Bahamas,google,organic,8,0,0,0,0,0,0
+mobile,Belarus,<Other>,<Other>,8,0,0,0,0,0,0
+desktop,Azerbaijan,shop.googlemerchandisestore.com,referral,8,3,0,0,0,0,0
+mobile,Bolivia,<Other>,<Other>,8,1,0,0,0,0,0
+mobile,Nigeria,google,cpc,8,1,0,0,0,0,0
+desktop,Norway,<Other>,organic,8,0,0,0,0,0,0
+desktop,Jamaica,<Other>,<Other>,8,2,0,0,0,0,0
+mobile,Bangladesh,<Other>,organic,8,2,1,0,0,0,0
+desktop,Guatemala,shop.googlemerchandisestore.com,referral,8,1,0,0,0,0,0
+mobile,Slovenia,(data deleted),(data deleted),8,1,0,0,0,0,0
+desktop,Slovenia,google,cpc,8,0,0,0,0,0,0
+tablet,Philippines,(direct),(none),8,4,2,2,2,2,2
+desktop,Luxembourg,google,organic,8,0,0,0,0,0,0
+desktop,Tunisia,(data deleted),(data deleted),8,3,2,2,2,2,2
+mobile,Albania,(direct),(none),8,1,1,1,1,1,1
+desktop,Latvia,google,cpc,8,3,1,0,0,0,0
+desktop,Puerto Rico,(data deleted),(data deleted),8,1,0,0,0,0,0
+tablet,Switzerland,(direct),(none),8,1,0,0,0,0,0
+tablet,Pakistan,<Other>,<Other>,8,1,0,0,0,0,0
+mobile,Costa Rica,google,cpc,7,1,0,0,0,0,0
+mobile,Bahrain,google,organic,7,3,1,0,0,0,0
+mobile,Iraq,shop.googlemerchandisestore.com,referral,7,1,0,0,0,0,0
+mobile,Uruguay,(data deleted),(data deleted),7,2,0,0,0,0,0
+desktop,Guatemala,<Other>,referral,7,4,1,0,0,0,0
+desktop,Myanmar (Burma),google,cpc,7,1,0,0,0,0,0
+desktop,Oman,<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Slovakia,google,cpc,7,2,0,0,0,0,0
+tablet,Argentina,(direct),(none),7,3,0,0,0,0,0
+desktop,Luxembourg,<Other>,<Other>,7,2,2,0,0,0,0
+desktop,Albania,<Other>,<Other>,7,3,0,0,0,0,0
+desktop,Serbia,<Other>,organic,7,1,0,0,0,0,0
+desktop,Uruguay,shop.googlemerchandisestore.com,referral,7,4,2,1,1,1,1
+tablet,Hungary,(direct),(none),7,0,0,0,0,0,0
+tablet,Hong Kong,(direct),(none),7,1,0,0,0,0,0
+mobile,Kazakhstan,<Other>,referral,7,1,1,0,0,0,0
+tablet,China,google,cpc,7,0,0,0,0,0,0
+mobile,Chile,<Other>,organic,7,2,0,0,0,0,0
+mobile,Luxembourg,<Other>,<Other>,7,1,0,0,0,0,0
+tablet,Morocco,google,organic,7,1,0,0,0,0,0
+desktop,Kenya,<Other>,referral,7,1,0,0,0,0,0
+tablet,Sweden,<Other>,referral,7,2,0,0,0,0,0
+tablet,Ukraine,google,organic,7,2,0,0,0,0,0
+desktop,France,<Other>,(data deleted),7,3,1,0,0,0,0
+mobile,Tunisia,<Other>,referral,7,1,0,0,0,0,0
+tablet,Israel,(direct),(none),7,0,0,0,0,0,0
+desktop,Honduras,(data deleted),(data deleted),7,1,1,0,0,0,0
+mobile,Venezuela,<Other>,referral,7,0,0,0,0,0,0
+desktop,Bahamas,(direct),(none),7,1,0,0,0,0,0
+mobile,Tunisia,shop.googlemerchandisestore.com,referral,7,1,0,0,0,0,0
+mobile,Egypt,<Other>,organic,7,1,0,0,0,0,0
+desktop,Kuwait,(data deleted),(data deleted),7,1,0,0,0,0,0
+mobile,Jamaica,<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Armenia,<Other>,referral,7,2,0,0,0,0,0
+desktop,Bahamas,(data deleted),(data deleted),7,1,0,0,0,0,0
+tablet,Hong Kong,<Other>,referral,7,2,0,0,0,0,0
+mobile,Bahamas,(direct),(none),7,2,1,1,1,0,0
+desktop,Belarus,<Other>,referral,7,1,0,0,0,0,0
+tablet,Peru,<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Nigeria,<Other>,organic,7,2,0,0,0,0,0
+desktop,Lithuania,<Other>,organic,7,2,1,0,0,0,0
+tablet,Lebanon,google,organic,7,1,1,0,0,0,0
+mobile,Panama,<Other>,<Other>,7,2,0,0,0,0,0
+mobile,Kenya,<Other>,referral,7,1,0,0,0,0,0
+tablet,Poland,(data deleted),(data deleted),7,0,0,0,0,0,0
+desktop,Estonia,google,cpc,7,2,0,0,0,0,0
+mobile,Azerbaijan,<Other>,referral,7,2,0,0,0,0,0
+desktop,Honduras,google,organic,7,1,1,0,0,0,0
+mobile,Cyprus,<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Panama,(direct),(none),7,1,0,0,0,0,0
+mobile,Jamaica,<Other>,referral,7,2,0,0,0,0,0
+desktop,Croatia,<Other>,organic,7,3,0,0,0,0,0
+desktop,Saudi Arabia,<Other>,organic,7,1,0,0,0,0,0
+mobile,Saudi Arabia,<Other>,organic,7,4,1,0,0,0,0
+desktop,Malta,<Other>,<Other>,7,2,0,0,0,0,0
+tablet,Belgium,(direct),(none),7,1,0,0,0,0,0
+mobile,Oman,google,organic,7,1,1,0,0,0,0
+desktop,Iceland,<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Lithuania,<Other>,organic,7,2,0,0,0,0,0
+desktop,Trinidad & Tobago,shop.googlemerchandisestore.com,referral,7,1,0,0,0,0,0
+mobile,Belarus,<Other>,referral,7,2,0,0,0,0,0
+mobile,Iceland,<Other>,<Other>,7,3,0,0,0,0,0
+tablet,Australia,shop.googlemerchandisestore.com,referral,7,0,0,0,0,0,0
+desktop,Guatemala,<Other>,<Other>,7,2,0,0,0,0,0
+desktop,Myanmar (Burma),<Other>,<Other>,7,1,0,0,0,0,0
+mobile,Kazakhstan,google,cpc,7,1,0,0,0,0,0
+desktop,Cyprus,(data deleted),(data deleted),7,2,2,0,0,0,0
+desktop,Palestine,google,cpc,7,1,0,0,0,0,0
+desktop,Myanmar (Burma),(data deleted),(data deleted),7,1,0,0,0,0,0
+mobile,Costa Rica,shop.googlemerchandisestore.com,referral,7,4,1,0,0,0,0
+tablet,Denmark,google,organic,7,3,0,0,0,0,0
+desktop,Jordan,google,cpc,6,1,0,0,0,0,0
+tablet,United Arab Emirates,google,organic,6,1,1,0,0,0,0
+mobile,Iraq,google,cpc,6,1,1,1,1,0,0
+mobile,Lebanon,<Other>,<Other>,6,3,0,0,0,0,0
+desktop,North Macedonia,(data deleted),(data deleted),6,2,1,1,1,0,0
+mobile,Kosovo,<Other>,<Other>,6,0,0,0,0,0,0
+tablet,Brazil,(data deleted),(data deleted),6,2,0,0,0,0,0
+tablet,France,(data deleted),(data deleted),6,1,0,0,0,0,0
+desktop,Singapore,<Other>,(data deleted),6,0,0,0,0,0,0
+tablet,Belgium,<Other>,referral,6,3,0,0,0,0,0
+tablet,Taiwan,(data deleted),(data deleted),6,1,1,1,1,1,1
+desktop,Macao,(direct),(none),6,0,0,0,0,0,0
+desktop,Palestine,(data deleted),(data deleted),6,2,1,1,1,1,1
+tablet,Vietnam,<Other>,referral,6,0,0,0,0,0,0
+mobile,Paraguay,google,organic,6,1,0,0,0,0,0
+desktop,Bahamas,<Other>,<Other>,6,2,0,0,0,0,0
+desktop,Kuwait,google,cpc,6,0,0,0,0,0,0
+desktop,Albania,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+mobile,Ecuador,<Other>,referral,6,4,1,0,0,0,0
+desktop,United Kingdom,<Other>,(data deleted),6,1,0,0,0,0,0
+desktop,Mongolia,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+tablet,Pakistan,(direct),(none),6,0,0,0,0,0,0
+desktop,El Salvador,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+mobile,Uruguay,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+tablet,Turkey,<Other>,<Other>,6,1,0,0,0,0,0
+desktop,North Macedonia,shop.googlemerchandisestore.com,referral,6,2,1,1,1,1,1
+tablet,Philippines,(data deleted),(data deleted),6,0,0,0,0,0,0
+mobile,Cambodia,<Other>,<Other>,6,0,0,0,0,0,0
+mobile,Jordan,google,cpc,6,2,0,0,0,0,0
+tablet,Romania,google,organic,6,0,0,0,0,0,0
+desktop,Latvia,<Other>,referral,6,0,0,0,0,0,0
+tablet,Brazil,shop.googlemerchandisestore.com,referral,6,0,0,0,0,0,0
+mobile,Nepal,(data deleted),(data deleted),6,1,1,0,0,0,0
+desktop,Bahamas,shop.googlemerchandisestore.com,referral,6,2,0,0,0,0,0
+mobile,Kosovo,google,organic,6,2,0,0,0,0,0
+mobile,Azerbaijan,shop.googlemerchandisestore.com,referral,6,2,1,0,0,0,0
+tablet,Greece,(direct),(none),6,1,0,0,0,0,0
+tablet,Switzerland,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+tablet,Indonesia,shop.googlemerchandisestore.com,referral,6,0,0,0,0,0,0
+mobile,Kosovo,(direct),(none),6,2,0,0,0,0,0
+mobile,Slovenia,google,cpc,6,1,0,0,0,0,0
+desktop,Palestine,<Other>,referral,6,1,1,1,1,1,0
+mobile,Estonia,<Other>,referral,6,2,0,0,0,0,0
+tablet,Romania,<Other>,referral,6,1,0,0,0,0,0
+desktop,Venezuela,<Other>,referral,6,2,1,1,1,0,0
+desktop,Slovenia,<Other>,organic,6,0,0,0,0,0,0
+desktop,Venezuela,<Other>,<Other>,6,0,0,0,0,0,0
+desktop,Nepal,(data deleted),(data deleted),6,1,0,0,0,0,0
+mobile,Malta,(direct),(none),6,2,0,0,0,0,0
+desktop,Ghana,<Other>,referral,6,1,0,0,0,0,0
+mobile,Norway,<Other>,organic,6,2,0,0,0,0,0
+tablet,Singapore,(data deleted),(data deleted),6,1,0,0,0,0,0
+desktop,Indonesia,<Other>,(data deleted),6,2,0,0,0,0,0
+mobile,El Salvador,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+mobile,Honduras,google,organic,6,0,0,0,0,0,0
+tablet,Colombia,shop.googlemerchandisestore.com,referral,6,0,0,0,0,0,0
+tablet,Sweden,<Other>,<Other>,6,2,1,1,1,1,0
+desktop,Cyprus,google,cpc,6,0,0,0,0,0,0
+desktop,Estonia,<Other>,organic,6,0,0,0,0,0,0
+tablet,Greece,<Other>,<Other>,6,0,0,0,0,0,0
+tablet,Australia,<Other>,referral,6,2,0,0,0,0,0
+mobile,Nepal,<Other>,referral,6,2,0,0,0,0,0
+mobile,Palestine,<Other>,referral,6,0,0,0,0,0,0
+tablet,Belgium,<Other>,<Other>,6,0,0,0,0,0,0
+tablet,Thailand,(direct),(none),6,2,2,1,1,1,0
+desktop,Armenia,shop.googlemerchandisestore.com,referral,6,2,0,0,0,0,0
+tablet,Malaysia,<Other>,<Other>,6,1,0,0,0,0,0
+tablet,Hong Kong,(data deleted),(data deleted),6,3,1,1,1,1,1
+desktop,Bolivia,<Other>,referral,6,0,0,0,0,0,0
+desktop,Croatia,google,cpc,6,3,0,0,0,0,0
+tablet,Hong Kong,google,cpc,6,1,1,1,1,1,0
+desktop,Cambodia,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+tablet,Saudi Arabia,google,organic,6,0,0,0,0,0,0
+mobile,Paraguay,(direct),(none),6,0,0,0,0,0,0
+desktop,Slovenia,(data deleted),(data deleted),6,3,2,1,1,1,1
+desktop,Armenia,<Other>,<Other>,6,1,0,0,0,0,0
+tablet,Malaysia,<Other>,referral,6,0,0,0,0,0,0
+mobile,Armenia,<Other>,<Other>,6,1,0,0,0,0,0
+tablet,Austria,(data deleted),(data deleted),6,3,0,0,0,0,0
+desktop,Georgia,(data deleted),(data deleted),6,1,0,0,0,0,0
+mobile,North Macedonia,<Other>,<Other>,6,3,0,0,0,0,0
+mobile,Macao,(data deleted),(data deleted),6,1,1,0,0,0,0
+mobile,Venezuela,shop.googlemerchandisestore.com,referral,6,1,0,0,0,0,0
+tablet,Egypt,google,organic,6,0,0,0,0,0,0
+desktop,Ghana,<Other>,<Other>,5,1,1,1,1,1,0
+desktop,Spain,<Other>,(data deleted),5,0,0,0,0,0,0
+mobile,Bahamas,<Other>,<Other>,5,1,1,1,1,0,0
+tablet,Sweden,shop.googlemerchandisestore.com,referral,5,1,0,0,0,0,0
+tablet,Austria,(direct),(none),5,2,0,0,0,0,0
+mobile,Uruguay,<Other>,organic,5,0,0,0,0,0,0
+desktop,Puerto Rico,<Other>,organic,5,1,0,0,0,0,0
+tablet,Philippines,<Other>,referral,5,2,0,0,0,0,0
+desktop,Luxembourg,<Other>,referral,5,0,0,0,0,0,0
+tablet,Indonesia,<Other>,organic,5,1,0,0,0,0,0
+mobile,Bahamas,<Other>,referral,5,0,0,0,0,0,0
+desktop,Ecuador,<Other>,organic,5,3,2,1,1,1,1
+desktop,Iceland,<Other>,referral,5,3,1,0,0,0,0
+desktop,Armenia,<Other>,referral,5,1,0,0,0,0,0
+tablet,Taiwan,google,cpc,5,1,0,0,0,0,0
+mobile,Trinidad & Tobago,(direct),(none),5,0,0,0,0,0,0
+mobile,Bahrain,(direct),(none),5,3,1,0,0,0,0
+tablet,Colombia,<Other>,<Other>,5,1,0,0,0,0,0
+mobile,Paraguay,<Other>,<Other>,5,0,0,0,0,0,0
+tablet,Argentina,<Other>,referral,5,1,0,0,0,0,0
+mobile,Iraq,(data deleted),(data deleted),5,0,0,0,0,0,0
+desktop,Sri Lanka,<Other>,organic,5,0,0,0,0,0,0
+mobile,Panama,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+desktop,Belarus,google,cpc,5,2,0,0,0,0,0
+desktop,Cyprus,shop.googlemerchandisestore.com,referral,5,1,0,0,0,0,0
+mobile,Albania,<Other>,referral,5,0,0,0,0,0,0
+tablet,Turkey,(data deleted),(data deleted),5,0,0,0,0,0,0
+desktop,Luxembourg,(direct),(none),5,1,0,0,0,0,0
+desktop,Macao,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+mobile,El Salvador,<Other>,<Other>,5,2,0,0,0,0,0
+mobile,Lithuania,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+tablet,Ecuador,google,organic,5,2,0,0,0,0,0
+tablet,Saudi Arabia,<Other>,<Other>,5,0,0,0,0,0,0
+desktop,Panama,google,cpc,5,3,1,0,0,0,0
+mobile,Estonia,<Other>,<Other>,5,2,0,0,0,0,0
+desktop,Panama,<Other>,<Other>,5,2,0,0,0,0,0
+desktop,Qatar,(data deleted),(data deleted),5,1,0,0,0,0,0
+desktop,Albania,<Other>,referral,5,3,1,1,1,1,0
+mobile,Myanmar (Burma),<Other>,referral,5,0,0,0,0,0,0
+tablet,Turkey,google,cpc,5,2,1,0,0,0,0
+desktop,Qatar,<Other>,referral,5,1,0,0,0,0,0
+mobile,Netherlands,<Other>,(data deleted),5,0,0,0,0,0,0
+mobile,Trinidad & Tobago,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+tablet,North Macedonia,google,organic,5,0,0,0,0,0,0
+desktop,Iceland,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+mobile,South Africa,<Other>,organic,5,2,0,0,0,0,0
+tablet,Singapore,google,cpc,5,4,0,0,0,0,0
+tablet,Belgium,(data deleted),(data deleted),5,1,0,0,0,0,0
+mobile,Turkey,<Other>,(data deleted),5,2,0,0,0,0,0
+desktop,Algeria,<Other>,organic,5,1,0,0,0,0,0
+mobile,Jordan,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+mobile,Albania,<Other>,<Other>,5,0,0,0,0,0,0
+mobile,Luxembourg,<Other>,referral,5,2,0,0,0,0,0
+mobile,Egypt,google,cpc,5,0,0,0,0,0,0
+desktop,Nepal,shop.googlemerchandisestore.com,referral,5,1,0,0,0,0,0
+desktop,Lebanon,<Other>,referral,5,0,0,0,0,0,0
+tablet,Vietnam,google,cpc,5,1,1,0,0,0,0
+mobile,Spain,<Other>,(data deleted),5,2,0,0,0,0,0
+tablet,Netherlands,google,cpc,5,0,0,0,0,0,0
+mobile,Macao,shop.googlemerchandisestore.com,referral,5,0,0,0,0,0,0
+mobile,Kuwait,<Other>,organic,5,0,0,0,0,0,0
+desktop,Guatemala,(data deleted),(data deleted),5,2,0,0,0,0,0
+mobile,Austria,<Other>,organic,5,1,0,0,0,0,0
+tablet,Japan,google,cpc,5,0,0,0,0,0,0
+tablet,Turkey,shop.googlemerchandisestore.com,referral,5,1,0,0,0,0,0
+mobile,New Zealand,google,cpc,5,0,0,0,0,0,0
+mobile,Guatemala,<Other>,<Other>,5,1,0,0,0,0,0
+mobile,Oman,<Other>,<Other>,5,0,0,0,0,0,0
+tablet,Thailand,<Other>,referral,5,0,0,0,0,0,0
+mobile,El Salvador,<Other>,organic,5,3,0,0,0,0,0
+tablet,Turkey,<Other>,referral,5,0,0,0,0,0,0
+mobile,Australia,<Other>,(data deleted),5,1,0,0,0,0,0
+tablet,Sri Lanka,(direct),(none),5,0,0,0,0,0,0
+mobile,Macao,<Other>,<Other>,5,1,0,0,0,0,0
+mobile,Macao,<Other>,referral,5,0,0,0,0,0,0
+mobile,Algeria,google,cpc,5,1,1,0,0,0,0
+mobile,Palestine,shop.googlemerchandisestore.com,referral,5,3,0,0,0,0,0
+desktop,Germany,<Other>,(data deleted),5,2,1,0,0,0,0
+mobile,Malta,google,organic,5,0,0,0,0,0,0
+tablet,(not set),(data deleted),(data deleted),5,0,0,0,0,0,0
+mobile,Algeria,(data deleted),(data deleted),5,2,0,0,0,0,0
+tablet,Israel,google,organic,5,2,1,1,1,0,0
+tablet,Vietnam,(direct),(none),5,1,0,0,0,0,0
+desktop,Bahamas,google,cpc,5,1,0,0,0,0,0
+desktop,Iraq,<Other>,organic,5,0,0,0,0,0,0
+desktop,Macao,<Other>,<Other>,5,0,0,0,0,0,0
+mobile,Qatar,shop.googlemerchandisestore.com,referral,5,3,0,0,0,0,0
+mobile,Kenya,shop.googlemerchandisestore.com,referral,5,1,0,0,0,0,0
+desktop,Dominican Republic,(data deleted),(data deleted),5,1,0,0,0,0,0
+desktop,Sweden,<Other>,(data deleted),5,1,0,0,0,0,0
+tablet,Brazil,<Other>,referral,5,1,0,0,0,0,0
+mobile,Qatar,<Other>,<Other>,5,1,0,0,0,0,0
+desktop,Bahrain,(direct),(none),5,1,0,0,0,0,0
+mobile,Puerto Rico,<Other>,referral,5,0,0,0,0,0,0
+mobile,Dominican Republic,(data deleted),(data deleted),5,3,2,2,2,2,1
+tablet,Mexico,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+mobile,Bahrain,<Other>,<Other>,4,0,0,0,0,0,0
+tablet,Norway,google,organic,4,0,0,0,0,0,0
+mobile,Algeria,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,Ghana,<Other>,<Other>,4,2,0,0,0,0,0
+tablet,Thailand,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+desktop,Estonia,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,New Zealand,<Other>,organic,4,3,1,1,1,0,0
+tablet,Indonesia,google,cpc,4,0,0,0,0,0,0
+tablet,Italy,google,cpc,4,2,2,0,0,0,0
+mobile,Paraguay,<Other>,referral,4,1,1,0,0,0,0
+desktop,Venezuela,<Other>,organic,4,0,0,0,0,0,0
+tablet,Peru,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+mobile,Bolivia,google,organic,4,1,0,0,0,0,0
+mobile,Venezuela,(data deleted),(data deleted),4,0,0,0,0,0,0
+desktop,China,<Other>,(data deleted),4,1,0,0,0,0,0
+tablet,Egypt,(direct),(none),4,0,0,0,0,0,0
+desktop,Macao,<Other>,referral,4,1,1,1,1,1,1
+desktop,Albania,(data deleted),(data deleted),4,0,0,0,0,0,0
+mobile,Cambodia,(data deleted),(data deleted),4,2,0,0,0,0,0
+tablet,Ireland,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+desktop,Ghana,google,cpc,4,1,0,0,0,0,0
+mobile,Luxembourg,(data deleted),(data deleted),4,2,1,1,1,0,0
+desktop,Australia,<Other>,(data deleted),4,4,2,0,0,0,0
+tablet,Japan,(data deleted),(data deleted),4,1,0,0,0,0,0
+tablet,Romania,<Other>,<Other>,4,0,0,0,0,0,0
+mobile,Ecuador,<Other>,organic,4,0,0,0,0,0,0
+desktop,Lebanon,<Other>,organic,4,0,0,0,0,0,0
+mobile,Myanmar (Burma),shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+desktop,Paraguay,<Other>,<Other>,4,0,0,0,0,0,0
+desktop,Honduras,<Other>,referral,4,2,0,0,0,0,0
+desktop,Paraguay,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+desktop,Bosnia & Herzegovina,<Other>,<Other>,4,0,0,0,0,0,0
+tablet,South Korea,google,cpc,4,1,0,0,0,0,0
+tablet,Hong Kong,shop.googlemerchandisestore.com,referral,4,2,0,0,0,0,0
+tablet,Puerto Rico,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+tablet,Uruguay,shop.googlemerchandisestore.com,referral,4,1,1,1,1,1,1
+tablet,Azerbaijan,(direct),(none),4,0,0,0,0,0,0
+tablet,Brazil,google,cpc,4,0,0,0,0,0,0
+desktop,Bulgaria,<Other>,organic,4,1,0,0,0,0,0
+tablet,Australia,(data deleted),(data deleted),4,0,0,0,0,0,0
+mobile,Poland,<Other>,(data deleted),4,2,1,0,0,0,0
+mobile,Kosovo,google,cpc,4,1,0,0,0,0,0
+mobile,Mongolia,<Other>,<Other>,4,0,0,0,0,0,0
+desktop,Guatemala,google,cpc,4,3,0,0,0,0,0
+mobile,Ecuador,(data deleted),(data deleted),4,0,0,0,0,0,0
+tablet,Finland,google,organic,4,1,0,0,0,0,0
+mobile,Panama,<Other>,referral,4,1,0,0,0,0,0
+tablet,Bangladesh,(direct),(none),4,1,0,0,0,0,0
+desktop,Dominican Republic,google,cpc,4,1,0,0,0,0,0
+desktop,Myanmar (Burma),shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+tablet,Serbia,google,organic,4,0,0,0,0,0,0
+mobile,Iceland,shop.googlemerchandisestore.com,referral,4,1,1,0,0,0,0
+desktop,Kosovo,<Other>,<Other>,4,0,0,0,0,0,0
+mobile,Bahrain,<Other>,referral,4,1,0,0,0,0,0
+tablet,Malaysia,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,Kazakhstan,(data deleted),(data deleted),4,1,0,0,0,0,0
+mobile,Croatia,<Other>,organic,4,1,0,0,0,0,0
+tablet,Singapore,<Other>,organic,4,0,0,0,0,0,0
+desktop,Lebanon,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,Tunisia,google,cpc,4,1,0,0,0,0,0
+tablet,Vietnam,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+desktop,Paraguay,(data deleted),(data deleted),4,0,0,0,0,0,0
+tablet,New Zealand,google,organic,4,0,0,0,0,0,0
+mobile,Jordan,<Other>,organic,4,1,0,0,0,0,0
+mobile,Cambodia,<Other>,referral,4,1,0,0,0,0,0
+desktop,Bosnia & Herzegovina,<Other>,referral,4,1,1,0,0,0,0
+tablet,Morocco,(data deleted),(data deleted),4,1,0,0,0,0,0
+mobile,Kosovo,shop.googlemerchandisestore.com,referral,4,1,1,1,1,1,1
+desktop,Nepal,<Other>,referral,4,1,0,0,0,0,0
+tablet,Nigeria,(direct),(none),4,0,0,0,0,0,0
+desktop,Kazakhstan,google,cpc,4,1,0,0,0,0,0
+mobile,Morocco,<Other>,organic,4,1,1,1,1,1,0
+mobile,Jordan,<Other>,referral,4,0,0,0,0,0,0
+desktop,Costa Rica,(data deleted),(data deleted),4,0,0,0,0,0,0
+mobile,Nepal,google,cpc,4,3,1,0,0,0,0
+mobile,Azerbaijan,google,cpc,4,0,0,0,0,0,0
+desktop,Oman,<Other>,referral,4,0,0,0,0,0,0
+tablet,Bulgaria,<Other>,<Other>,4,1,1,0,0,0,0
+mobile,Venezuela,google,cpc,4,1,0,0,0,0,0
+mobile,Nepal,shop.googlemerchandisestore.com,referral,4,2,0,0,0,0,0
+mobile,Latvia,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+mobile,Guatemala,<Other>,referral,4,1,0,0,0,0,0
+tablet,Germany,google,cpc,4,1,1,1,1,1,1
+tablet,Russia,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+tablet,Germany,<Other>,organic,4,2,0,0,0,0,0
+desktop,Panama,shop.googlemerchandisestore.com,referral,4,2,1,1,1,1,1
+desktop,Bosnia & Herzegovina,google,cpc,4,0,0,0,0,0,0
+mobile,Kuwait,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,Jamaica,google,cpc,4,2,0,0,0,0,0
+mobile,China,<Other>,(data deleted),4,0,0,0,0,0,0
+mobile,Costa Rica,(data deleted),(data deleted),4,0,0,0,0,0,0
+mobile,Qatar,<Other>,referral,4,2,0,0,0,0,0
+desktop,Cyprus,<Other>,organic,4,0,0,0,0,0,0
+tablet,United States,<Other>,(data deleted),4,0,0,0,0,0,0
+desktop,Qatar,google,cpc,4,1,0,0,0,0,0
+desktop,Luxembourg,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+desktop,Jamaica,shop.googlemerchandisestore.com,referral,4,1,0,0,0,0,0
+mobile,Serbia,google,cpc,4,1,0,0,0,0,0
+desktop,Netherlands,<Other>,(data deleted),4,1,0,0,0,0,0
+mobile,Uruguay,google,cpc,4,1,0,0,0,0,0
+desktop,Kazakhstan,<Other>,organic,4,1,0,0,0,0,0
+tablet,Poland,shop.googlemerchandisestore.com,referral,4,0,0,0,0,0,0
+mobile,Mongolia,(data deleted),(data deleted),4,2,0,0,0,0,0
+desktop,Kuwait,<Other>,organic,4,1,0,0,0,0,0
+tablet,Israel,<Other>,<Other>,4,3,0,0,0,0,0
+tablet,Portugal,<Other>,referral,4,2,0,0,0,0,0
+desktop,Bolivia,shop.googlemerchandisestore.com,referral,4,2,0,0,0,0,0
+mobile,Bahamas,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+tablet,Hungary,<Other>,<Other>,3,1,0,0,0,0,0
+tablet,Chile,google,organic,3,1,1,0,0,0,0
+tablet,Hong Kong,<Other>,<Other>,3,2,1,1,1,1,1
+tablet,Ecuador,(direct),(none),3,0,0,0,0,0,0
+mobile,Belarus,google,cpc,3,0,0,0,0,0,0
+tablet,Ireland,<Other>,referral,3,2,0,0,0,0,0
+tablet,(not set),<Other>,referral,3,1,0,0,0,0,0
+mobile,Lithuania,google,cpc,3,0,0,0,0,0,0
+desktop,Honduras,<Other>,organic,3,1,0,0,0,0,0
+desktop,Albania,google,cpc,3,0,0,0,0,0,0
+mobile,Slovenia,<Other>,organic,3,0,0,0,0,0,0
+tablet,United Arab Emirates,(direct),(none),3,1,1,1,1,1,1
+desktop,Nepal,google,cpc,3,0,0,0,0,0,0
+tablet,Nepal,(direct),(none),3,1,1,1,1,0,0
+desktop,Oman,(data deleted),(data deleted),3,0,0,0,0,0,0
+mobile,Mongolia,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+mobile,Malta,<Other>,referral,3,1,0,0,0,0,0
+desktop,Panama,(data deleted),(data deleted),3,0,0,0,0,0,0
+desktop,Kosovo,(data deleted),(data deleted),3,2,0,0,0,0,0
+mobile,Latvia,google,cpc,3,0,0,0,0,0,0
+mobile,Bahrain,(data deleted),(data deleted),3,1,0,0,0,0,0
+desktop,Dominican Republic,<Other>,organic,3,1,0,0,0,0,0
+tablet,Belgium,shop.googlemerchandisestore.com,referral,3,3,0,0,0,0,0
+tablet,Malaysia,(data deleted),(data deleted),3,1,1,0,0,0,0
+desktop,Mongolia,google,cpc,3,1,0,0,0,0,0
+mobile,Japan,<Other>,(data deleted),3,0,0,0,0,0,0
+mobile,Cyprus,(data deleted),(data deleted),3,0,0,0,0,0,0
+tablet,Slovakia,(direct),(none),3,0,0,0,0,0,0
+tablet,Ireland,(data deleted),(data deleted),3,2,0,0,0,0,0
+mobile,Kazakhstan,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Estonia,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+tablet,Italy,(data deleted),(data deleted),3,1,0,0,0,0,0
+tablet,Peru,<Other>,organic,3,0,0,0,0,0,0
+desktop,Bosnia & Herzegovina,(data deleted),(data deleted),3,1,0,0,0,0,0
+desktop,Luxembourg,<Other>,organic,3,0,0,0,0,0,0
+tablet,Ukraine,<Other>,<Other>,3,0,0,0,0,0,0
+tablet,Netherlands,<Other>,organic,3,0,0,0,0,0,0
+tablet,Denmark,<Other>,<Other>,3,1,1,0,0,0,0
+tablet,Austria,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+desktop,Kenya,<Other>,organic,3,1,0,0,0,0,0
+desktop,Puerto Rico,google,cpc,3,0,0,0,0,0,0
+desktop,Taiwan,<Other>,(data deleted),3,2,1,0,0,0,0
+tablet,Nigeria,google,organic,3,1,0,0,0,0,0
+tablet,Morocco,<Other>,<Other>,3,0,0,0,0,0,0
+tablet,Thailand,<Other>,<Other>,3,0,0,0,0,0,0
+mobile,Lebanon,google,cpc,3,0,0,0,0,0,0
+tablet,Poland,google,cpc,3,0,0,0,0,0,0
+desktop,Belarus,<Other>,organic,3,0,0,0,0,0,0
+mobile,North Macedonia,google,cpc,3,0,0,0,0,0,0
+mobile,Oman,<Other>,organic,3,0,0,0,0,0,0
+desktop,Kosovo,google,cpc,3,1,0,0,0,0,0
+mobile,Georgia,google,cpc,3,1,0,0,0,0,0
+tablet,Greece,<Other>,organic,3,0,0,0,0,0,0
+tablet,Russia,<Other>,referral,3,0,0,0,0,0,0
+mobile,Puerto Rico,<Other>,organic,3,0,0,0,0,0,0
+mobile,Bulgaria,<Other>,organic,3,0,0,0,0,0,0
+desktop,Macao,<Other>,organic,3,0,0,0,0,0,0
+desktop,Latvia,(data deleted),(data deleted),3,0,0,0,0,0,0
+tablet,Brazil,<Other>,organic,3,0,0,0,0,0,0
+mobile,Guatemala,shop.googlemerchandisestore.com,referral,3,1,1,1,1,1,1
+mobile,Trinidad & Tobago,<Other>,<Other>,3,1,0,0,0,0,0
+tablet,Slovakia,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Latvia,<Other>,organic,3,0,0,0,0,0,0
+tablet,Vietnam,(data deleted),(data deleted),3,0,0,0,0,0,0
+mobile,Palestine,(data deleted),(data deleted),3,2,0,0,0,0,0
+desktop,Jordan,<Other>,organic,3,0,0,0,0,0,0
+mobile,El Salvador,<Other>,referral,3,2,0,0,0,0,0
+tablet,South Africa,<Other>,<Other>,3,0,0,0,0,0,0
+desktop,El Salvador,google,cpc,3,0,0,0,0,0,0
+tablet,(not set),shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+tablet,Puerto Rico,(data deleted),(data deleted),3,1,0,0,0,0,0
+desktop,Honduras,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Iceland,<Other>,referral,3,1,0,0,0,0,0
+desktop,Myanmar (Burma),<Other>,organic,3,0,0,0,0,0,0
+desktop,Bahamas,<Other>,referral,3,0,0,0,0,0,0
+mobile,Bosnia & Herzegovina,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+tablet,Indonesia,(data deleted),(data deleted),3,0,0,0,0,0,0
+tablet,Mexico,<Other>,<Other>,3,1,0,0,0,0,0
+tablet,Thailand,(data deleted),(data deleted),3,1,1,1,1,1,1
+desktop,Belarus,(data deleted),(data deleted),3,2,0,0,0,0,0
+mobile,Cambodia,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Italy,<Other>,(data deleted),3,0,0,0,0,0,0
+tablet,South Korea,(data deleted),(data deleted),3,0,0,0,0,0,0
+tablet,Czechia,<Other>,<Other>,3,0,0,0,0,0,0
+tablet,Japan,<Other>,organic,3,2,0,0,0,0,0
+desktop,Italy,<Other>,(data deleted),3,1,0,0,0,0,0
+mobile,United Kingdom,<Other>,(data deleted),3,1,0,0,0,0,0
+tablet,Ukraine,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+tablet,Mexico,<Other>,organic,3,1,0,0,0,0,0
+tablet,Puerto Rico,(direct),(none),3,1,0,0,0,0,0
+tablet,South Korea,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+desktop,Venezuela,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+desktop,Bahrain,google,cpc,3,1,0,0,0,0,0
+mobile,Malta,google,cpc,3,0,0,0,0,0,0
+tablet,Russia,(data deleted),(data deleted),3,1,0,0,0,0,0
+tablet,Slovenia,google,organic,3,1,0,0,0,0,0
+tablet,France,<Other>,organic,3,1,0,0,0,0,0
+mobile,Oman,<Other>,referral,3,0,0,0,0,0,0
+desktop,Bahrain,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+desktop,Mexico,<Other>,(data deleted),3,0,0,0,0,0,0
+desktop,Mongolia,<Other>,referral,3,2,0,0,0,0,0
+desktop,Lebanon,google,cpc,3,0,0,0,0,0,0
+tablet,Lebanon,(direct),(none),3,1,0,0,0,0,0
+mobile,Honduras,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+tablet,Sri Lanka,google,organic,3,1,0,0,0,0,0
+tablet,Australia,google,cpc,3,0,0,0,0,0,0
+desktop,Japan,<Other>,(data deleted),3,1,0,0,0,0,0
+desktop,El Salvador,<Other>,organic,3,0,0,0,0,0,0
+mobile,Kenya,(data deleted),(data deleted),3,2,1,0,0,0,0
+mobile,Georgia,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Cambodia,google,cpc,3,1,0,0,0,0,0
+desktop,Georgia,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+tablet,Paraguay,google,organic,3,0,0,0,0,0,0
+mobile,Kuwait,google,cpc,3,1,0,0,0,0,0
+tablet,Chile,google,cpc,3,1,0,0,0,0,0
+tablet,Malaysia,google,cpc,3,1,0,0,0,0,0
+tablet,Poland,<Other>,organic,3,0,0,0,0,0,0
+mobile,Bolivia,<Other>,referral,3,2,2,1,1,0,0
+tablet,Israel,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+tablet,Bangladesh,google,organic,3,0,0,0,0,0,0
+desktop,Trinidad & Tobago,(data deleted),(data deleted),3,1,0,0,0,0,0
+desktop,Paraguay,<Other>,referral,3,0,0,0,0,0,0
+tablet,Bahrain,google,organic,3,2,0,0,0,0,0
+mobile,Qatar,google,cpc,3,0,0,0,0,0,0
+mobile,Bolivia,(data deleted),(data deleted),3,1,0,0,0,0,0
+desktop,Azerbaijan,google,cpc,3,2,0,0,0,0,0
+mobile,Lebanon,<Other>,referral,3,0,0,0,0,0,0
+mobile,Palestine,google,cpc,3,0,0,0,0,0,0
+tablet,Lebanon,<Other>,<Other>,3,1,0,0,0,0,0
+desktop,Latvia,<Other>,organic,3,0,0,0,0,0,0
+mobile,North Macedonia,<Other>,referral,3,1,0,0,0,0,0
+tablet,United Arab Emirates,shop.googlemerchandisestore.com,referral,3,0,0,0,0,0,0
+desktop,Bahrain,<Other>,<Other>,3,0,0,0,0,0,0
+tablet,Lebanon,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+desktop,Bosnia & Herzegovina,shop.googlemerchandisestore.com,referral,3,1,0,0,0,0,0
+mobile,Puerto Rico,google,cpc,3,0,0,0,0,0,0
+desktop,Costa Rica,google,cpc,3,0,0,0,0,0,0
+desktop,Costa Rica,<Other>,organic,2,1,0,0,0,0,0
+mobile,Paraguay,google,cpc,2,0,0,0,0,0,0
+mobile,Georgia,(data deleted),(data deleted),2,1,0,0,0,0,0
+tablet,Nigeria,<Other>,referral,2,0,0,0,0,0,0
+mobile,Myanmar (Burma),(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Palestine,<Other>,organic,2,0,0,0,0,0,0
+desktop,Bolivia,google,cpc,2,0,0,0,0,0,0
+mobile,Costa Rica,<Other>,organic,2,1,0,0,0,0,0
+tablet,Saudi Arabia,<Other>,referral,2,0,0,0,0,0,0
+mobile,Belarus,(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Israel,<Other>,(data deleted),2,0,0,0,0,0,0
+mobile,Palestine,<Other>,organic,2,0,0,0,0,0,0
+tablet,Austria,google,cpc,2,0,0,0,0,0,0
+desktop,(not set),<Other>,(data deleted),2,1,0,0,0,0,0
+tablet,Portugal,<Other>,<Other>,2,0,0,0,0,0,0
+mobile,Azerbaijan,(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Azerbaijan,<Other>,organic,2,1,0,0,0,0,0
+mobile,Kosovo,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Estonia,google,cpc,2,1,0,0,0,0,0
+desktop,Uruguay,google,cpc,2,0,0,0,0,0,0
+mobile,Trinidad & Tobago,<Other>,organic,2,0,0,0,0,0,0
+tablet,Switzerland,google,cpc,2,0,0,0,0,0,0
+mobile,Paraguay,(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Azerbaijan,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,North Macedonia,<Other>,referral,2,0,0,0,0,0,0
+tablet,Iraq,<Other>,referral,2,0,0,0,0,0,0
+mobile,North Macedonia,<Other>,organic,2,0,0,0,0,0,0
+tablet,Slovakia,google,organic,2,0,0,0,0,0,0
+tablet,Bahrain,(direct),(none),2,0,0,0,0,0,0
+tablet,Finland,<Other>,<Other>,2,0,0,0,0,0,0
+mobile,Bolivia,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+desktop,North Macedonia,google,cpc,2,0,0,0,0,0,0
+desktop,Venezuela,google,cpc,2,0,0,0,0,0,0
+mobile,Denmark,<Other>,(data deleted),2,1,0,0,0,0,0
+desktop,Jamaica,google,cpc,2,0,0,0,0,0,0
+mobile,Kosovo,<Other>,organic,2,1,0,0,0,0,0
+tablet,Croatia,<Other>,referral,2,1,0,0,0,0,0
+tablet,Sri Lanka,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+tablet,Bulgaria,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+tablet,Hungary,<Other>,referral,2,0,0,0,0,0,0
+tablet,Norway,(direct),(none),2,0,0,0,0,0,0
+mobile,Taiwan,<Other>,(data deleted),2,1,0,0,0,0,0
+desktop,Philippines,<Other>,(data deleted),2,0,0,0,0,0,0
+tablet,Slovakia,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Bosnia & Herzegovina,<Other>,referral,2,0,0,0,0,0,0
+tablet,Chile,(direct),(none),2,1,1,0,0,0,0
+tablet,South Africa,google,organic,2,1,0,0,0,0,0
+mobile,Albania,google,cpc,2,0,0,0,0,0,0
+desktop,Malta,shop.googlemerchandisestore.com,referral,2,1,0,0,0,0,0
+mobile,Jamaica,<Other>,organic,2,0,0,0,0,0,0
+tablet,Uruguay,<Other>,referral,2,2,2,1,1,1,0
+desktop,Bahamas,<Other>,organic,2,0,0,0,0,0,0
+tablet,Austria,<Other>,organic,2,1,0,0,0,0,0
+mobile,Sweden,<Other>,(data deleted),2,0,0,0,0,0,0
+desktop,Trinidad & Tobago,google,cpc,2,0,0,0,0,0,0
+tablet,Finland,<Other>,organic,2,1,1,0,0,0,0
+mobile,Dominican Republic,<Other>,referral,2,1,0,0,0,0,0
+tablet,Argentina,<Other>,<Other>,2,0,0,0,0,0,0
+desktop,Palestine,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+mobile,Peru,<Other>,(data deleted),2,0,0,0,0,0,0
+desktop,Tunisia,google,cpc,2,0,0,0,0,0,0
+tablet,Jordan,google,organic,2,1,0,0,0,0,0
+mobile,Bolivia,<Other>,organic,2,0,0,0,0,0,0
+mobile,Guatemala,<Other>,organic,2,0,0,0,0,0,0
+desktop,Jamaica,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,El Salvador,google,cpc,2,0,0,0,0,0,0
+tablet,Slovakia,<Other>,referral,2,2,0,0,0,0,0
+desktop,Armenia,(data deleted),(data deleted),2,1,0,0,0,0,0
+mobile,Puerto Rico,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Croatia,google,organic,2,2,0,0,0,0,0
+mobile,Trinidad & Tobago,google,cpc,2,0,0,0,0,0,0
+mobile,Oman,google,cpc,2,0,0,0,0,0,0
+mobile,Cyprus,shop.googlemerchandisestore.com,referral,2,1,1,0,0,0,0
+tablet,Guatemala,<Other>,referral,2,1,0,0,0,0,0
+mobile,Kenya,google,cpc,2,0,0,0,0,0,0
+tablet,Nigeria,<Other>,<Other>,2,1,0,0,0,0,0
+desktop,Bahrain,<Other>,organic,2,2,1,0,0,0,0
+mobile,Cambodia,<Other>,organic,2,1,0,0,0,0,0
+tablet,Kenya,google,organic,2,1,0,0,0,0,0
+tablet,Romania,(data deleted),(data deleted),2,1,1,1,1,1,1
+tablet,Croatia,<Other>,organic,2,1,0,0,0,0,0
+desktop,Lebanon,(data deleted),(data deleted),2,1,0,0,0,0,0
+tablet,United Arab Emirates,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Cyprus,<Other>,referral,2,0,0,0,0,0,0
+tablet,Switzerland,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Venezuela,<Other>,organic,2,0,0,0,0,0,0
+mobile,Albania,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Bolivia,google,cpc,2,1,0,0,0,0,0
+desktop,Oman,shop.googlemerchandisestore.com,referral,2,1,0,0,0,0,0
+tablet,Sri Lanka,<Other>,<Other>,2,0,0,0,0,0,0
+tablet,Finland,google,cpc,2,0,0,0,0,0,0
+desktop,Honduras,google,cpc,2,0,0,0,0,0,0
+desktop,Malta,<Other>,organic,2,0,0,0,0,0,0
+tablet,Cambodia,google,organic,2,2,0,0,0,0,0
+mobile,Estonia,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,China,<Other>,organic,2,1,0,0,0,0,0
+tablet,Finland,shop.googlemerchandisestore.com,referral,2,2,1,0,0,0,0
+tablet,Greece,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+desktop,Costa Rica,shop.googlemerchandisestore.com,referral,2,1,0,0,0,0,0
+desktop,Macao,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Philippines,google,cpc,2,1,1,1,1,1,1
+mobile,Serbia,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+tablet,Malaysia,<Other>,organic,2,0,0,0,0,0,0
+tablet,Switzerland,<Other>,referral,2,1,0,0,0,0,0
+tablet,Norway,<Other>,<Other>,2,0,0,0,0,0,0
+desktop,Belgium,<Other>,(data deleted),2,0,0,0,0,0,0
+tablet,Kazakhstan,google,organic,2,0,0,0,0,0,0
+desktop,Malta,<Other>,referral,2,2,0,0,0,0,0
+tablet,Pakistan,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Nepal,google,organic,2,0,0,0,0,0,0
+tablet,Uruguay,google,organic,2,1,1,0,0,0,0
+desktop,Georgia,<Other>,organic,2,0,0,0,0,0,0
+mobile,Germany,<Other>,(data deleted),2,0,0,0,0,0,0
+desktop,Qatar,<Other>,organic,2,0,0,0,0,0,0
+desktop,Bolivia,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Saudi Arabia,(direct),(none),2,0,0,0,0,0,0
+mobile,Myanmar (Burma),google,cpc,2,1,0,0,0,0,0
+tablet,Peru,google,cpc,2,0,0,0,0,0,0
+desktop,Luxembourg,(data deleted),(data deleted),2,2,0,0,0,0,0
+tablet,Norway,shop.googlemerchandisestore.com,referral,2,1,0,0,0,0,0
+mobile,Lebanon,<Other>,organic,2,0,0,0,0,0,0
+tablet,Italy,<Other>,organic,2,0,0,0,0,0,0
+tablet,Kuwait,google,organic,2,0,0,0,0,0,0
+tablet,Ukraine,<Other>,referral,2,0,0,0,0,0,0
+desktop,Ireland,<Other>,(data deleted),2,0,0,0,0,0,0
+tablet,Israel,google,cpc,2,0,0,0,0,0,0
+tablet,South Africa,<Other>,referral,2,1,0,0,0,0,0
+desktop,Jamaica,<Other>,organic,2,0,0,0,0,0,0
+tablet,Kenya,(direct),(none),2,1,0,0,0,0,0
+mobile,Belarus,<Other>,organic,2,1,0,0,0,0,0
+mobile,Iceland,google,cpc,2,0,0,0,0,0,0
+desktop,Peru,<Other>,(data deleted),2,2,0,0,0,0,0
+tablet,Denmark,(direct),(none),2,0,0,0,0,0,0
+tablet,Portugal,(data deleted),(data deleted),2,1,0,0,0,0,0
+desktop,Georgia,google,cpc,2,1,0,0,0,0,0
+desktop,Ghana,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Greece,<Other>,referral,2,0,0,0,0,0,0
+tablet,Finland,<Other>,referral,2,2,0,0,0,0,0
+mobile,Panama,google,cpc,2,0,0,0,0,0,0
+tablet,Palestine,google,organic,2,1,1,1,1,1,1
+mobile,Ghana,google,cpc,2,1,0,0,0,0,0
+mobile,North Macedonia,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Latvia,google,organic,2,0,0,0,0,0,0
+mobile,Honduras,<Other>,<Other>,2,0,0,0,0,0,0
+mobile,Iceland,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Bolivia,google,organic,2,1,0,0,0,0,0
+mobile,North Macedonia,shop.googlemerchandisestore.com,referral,2,1,0,0,0,0,0
+mobile,Malta,(data deleted),(data deleted),2,0,0,0,0,0,0
+tablet,Sweden,google,cpc,2,0,0,0,0,0,0
+mobile,Lebanon,(data deleted),(data deleted),2,1,0,0,0,0,0
+mobile,Kenya,<Other>,organic,2,0,0,0,0,0,0
+tablet,Portugal,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+tablet,Austria,<Other>,<Other>,2,2,0,0,0,0,0
+tablet,(not set),google,cpc,2,0,0,0,0,0,0
+mobile,Tunisia,<Other>,organic,2,0,0,0,0,0,0
+mobile,Qatar,(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Bahrain,<Other>,referral,2,0,0,0,0,0,0
+mobile,Luxembourg,shop.googlemerchandisestore.com,referral,2,1,1,0,0,0,0
+mobile,Malta,<Other>,<Other>,2,0,0,0,0,0,0
+mobile,Bahrain,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+mobile,Jamaica,(data deleted),(data deleted),2,2,1,0,0,0,0
+desktop,Iceland,(data deleted),(data deleted),2,0,0,0,0,0,0
+desktop,Bosnia & Herzegovina,<Other>,organic,2,0,0,0,0,0,0
+tablet,North Macedonia,shop.googlemerchandisestore.com,referral,2,0,0,0,0,0,0
+mobile,Bahamas,(data deleted),(data deleted),2,0,0,0,0,0,0
+mobile,Panama,(data deleted),(data deleted),2,1,0,0,0,0,0
+tablet,Algeria,google,organic,2,0,0,0,0,0,0
+tablet,Hungary,google,organic,1,0,0,0,0,0,0
+tablet,Bulgaria,google,organic,1,0,0,0,0,0,0
+mobile,Honduras,<Other>,referral,1,0,0,0,0,0,0
+tablet,South Africa,(data deleted),(data deleted),1,1,0,0,0,0,0
+mobile,Kenya,<Other>,(data deleted),1,1,0,0,0,0,0
+desktop,Bahamas,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Armenia,google,cpc,1,0,0,0,0,0,0
+mobile,Macao,<Other>,organic,1,0,0,0,0,0,0
+mobile,Mexico,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Colombia,<Other>,referral,1,0,0,0,0,0,0
+tablet,Nigeria,shop.googlemerchandisestore.com,referral,1,1,0,0,0,0,0
+tablet,Georgia,google,organic,1,0,0,0,0,0,0
+tablet,Ecuador,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Norway,<Other>,referral,1,0,0,0,0,0,0
+tablet,Saudi Arabia,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Panama,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,New Zealand,<Other>,organic,1,0,0,0,0,0,0
+tablet,Morocco,(direct),(none),1,0,0,0,0,0,0
+mobile,Jamaica,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Israel,<Other>,organic,1,0,0,0,0,0,0
+tablet,Serbia,<Other>,referral,1,0,0,0,0,0,0
+mobile,Nigeria,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Venezuela,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Russia,google,cpc,1,0,0,0,0,0,0
+mobile,Serbia,<Other>,organic,1,0,0,0,0,0,0
+desktop,Ghana,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Portugal,google,cpc,1,1,0,0,0,0,0
+tablet,Romania,google,cpc,1,0,0,0,0,0,0
+tablet,Iraq,(direct),(none),1,0,0,0,0,0,0
+tablet,Bolivia,(direct),(none),1,0,0,0,0,0,0
+desktop,Turkey,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Croatia,(direct),(none),1,1,0,0,0,0,0
+tablet,Mongolia,<Other>,<Other>,1,1,0,0,0,0,0
+mobile,Malta,<Other>,organic,1,0,0,0,0,0,0
+tablet,Brazil,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Sri Lanka,google,cpc,1,1,0,0,0,0,0
+tablet,Slovenia,<Other>,<Other>,1,1,0,0,0,0,0
+desktop,Iceland,google,cpc,1,0,0,0,0,0,0
+tablet,Slovakia,<Other>,<Other>,1,1,0,0,0,0,0
+desktop,South Korea,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Malta,(data deleted),(data deleted),1,1,1,0,0,0,0
+tablet,Norway,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Armenia,(data deleted),(data deleted),1,1,1,1,1,1,0
+desktop,United Kingdom,(data deleted),referral,1,0,0,0,0,0,0
+tablet,Macao,<Other>,referral,1,1,0,0,0,0,0
+mobile,Mongolia,<Other>,referral,1,0,0,0,0,0,0
+tablet,Cyprus,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Colombia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Albania,shop.googlemerchandisestore.com,referral,1,1,1,0,0,0,0
+tablet,New Zealand,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Bolivia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Mongolia,(direct),(none),1,0,0,0,0,0,0
+tablet,Oman,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Jamaica,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Puerto Rico,google,organic,1,1,0,0,0,0,0
+tablet,Kazakhstan,(direct),(none),1,0,0,0,0,0,0
+mobile,South Africa,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Qatar,<Other>,organic,1,0,0,0,0,0,0
+desktop,Kosovo,<Other>,referral,1,1,0,0,0,0,0
+mobile,Oman,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+desktop,Oman,google,cpc,1,0,0,0,0,0,0
+mobile,Belarus,<Other>,(data deleted),1,1,1,1,1,0,0
+mobile,Bahrain,google,cpc,1,1,0,0,0,0,0
+tablet,Lebanon,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Morocco,<Other>,organic,1,0,0,0,0,0,0
+tablet,Palestine,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Jordan,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Croatia,<Other>,<Other>,1,1,0,0,0,0,0
+tablet,Iceland,<Other>,referral,1,0,0,0,0,0,0
+tablet,Israel,(data deleted),(data deleted),1,0,0,0,0,0,0
+desktop,India,google,<Other>,1,0,0,0,0,0,0
+tablet,Czechia,google,organic,1,0,0,0,0,0,0
+mobile,Honduras,<Other>,organic,1,0,0,0,0,0,0
+mobile,Iraq,<Other>,organic,1,1,0,0,0,0,0
+mobile,Dominican Republic,google,cpc,1,0,0,0,0,0,0
+desktop,Serbia,<Other>,(data deleted),1,1,0,0,0,0,0
+mobile,Ghana,<Other>,organic,1,1,0,0,0,0,0
+tablet,Cyprus,<Other>,referral,1,0,0,0,0,0,0
+mobile,Ghana,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+mobile,Venezuela,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,United States,(data deleted),referral,1,1,0,0,0,0,0
+desktop,Estonia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Iceland,<Other>,<Other>,1,1,0,0,0,0,0
+desktop,Macao,google,cpc,1,0,0,0,0,0,0
+mobile,Ghana,<Other>,referral,1,0,0,0,0,0,0
+tablet,Myanmar (Burma),<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Slovakia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Romania,shop.googlemerchandisestore.com,referral,1,1,0,0,0,0,0
+desktop,Colombia,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Azerbaijan,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+desktop,Panama,<Other>,organic,1,1,0,0,0,0,0
+tablet,Czechia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,India,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Argentina,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Guatemala,google,organic,1,0,0,0,0,0,0
+tablet,Ireland,google,cpc,1,0,0,0,0,0,0
+desktop,Portugal,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Georgia,<Other>,<Other>,1,1,0,0,0,0,0
+tablet,Israel,<Other>,referral,1,0,0,0,0,0,0
+desktop,Tunisia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Latvia,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+mobile,Hong Kong,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Oman,(direct),(none),1,0,0,0,0,0,0
+mobile,Honduras,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Cyprus,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Guatemala,google,cpc,1,0,0,0,0,0,0
+mobile,Mongolia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Chile,(data deleted),(data deleted),1,1,0,0,0,0,0
+desktop,Malaysia,<Other>,(data deleted),1,1,0,0,0,0,0
+mobile,Trinidad & Tobago,<Other>,referral,1,0,0,0,0,0,0
+tablet,Ukraine,<Other>,organic,1,1,0,0,0,0,0
+tablet,New Zealand,(direct),(none),1,0,0,0,0,0,0
+tablet,Myanmar (Burma),google,cpc,1,0,0,0,0,0,0
+tablet,Iceland,(direct),(none),1,1,0,0,0,0,0
+tablet,Georgia,(direct),(none),1,1,0,0,0,0,0
+tablet,Oman,google,cpc,1,0,0,0,0,0,0
+tablet,Oman,google,organic,1,0,0,0,0,0,0
+mobile,Cambodia,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Philippines,<Other>,organic,1,0,0,0,0,0,0
+tablet,Turkey,<Other>,organic,1,1,0,0,0,0,0
+tablet,Thailand,google,cpc,1,0,0,0,0,0,0
+tablet,Norway,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Macao,<Other>,<Other>,1,1,0,0,0,0,0
+tablet,Oman,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Thailand,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Jamaica,google,organic,1,0,0,0,0,0,0
+tablet,Hong Kong,<Other>,organic,1,0,0,0,0,0,0
+tablet,Cyprus,google,organic,1,0,0,0,0,0,0
+tablet,Morocco,google,cpc,1,0,0,0,0,0,0
+mobile,Vietnam,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Saudi Arabia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Taiwan,<Other>,organic,1,0,0,0,0,0,0
+desktop,Switzerland,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Albania,(direct),(none),1,0,0,0,0,0,0
+mobile,Luxembourg,<Other>,organic,1,0,0,0,0,0,0
+mobile,Kosovo,<Other>,referral,1,0,0,0,0,0,0
+mobile,Iceland,<Other>,organic,1,0,0,0,0,0,0
+tablet,Jordan,(direct),(none),1,0,0,0,0,0,0
+desktop,North Macedonia,<Other>,organic,1,1,0,0,0,0,0
+tablet,Iceland,google,organic,1,0,0,0,0,0,0
+desktop,Albania,<Other>,organic,1,0,0,0,0,0,0
+tablet,Bangladesh,<Other>,referral,1,0,0,0,0,0,0
+mobile,Paraguay,shop.googlemerchandisestore.com,referral,1,1,1,1,1,1,1
+mobile,Albania,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,United States,<Other>,cpc,1,1,1,0,0,0,0
+tablet,Qatar,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+desktop,Hungary,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Denmark,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Cyprus,google,cpc,1,0,0,0,0,0,0
+tablet,Uruguay,(direct),(none),1,0,0,0,0,0,0
+mobile,Latvia,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Nepal,<Other>,organic,1,0,0,0,0,0,0
+mobile,Portugal,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Algeria,<Other>,organic,1,0,0,0,0,0,0
+tablet,Slovenia,(direct),(none),1,0,0,0,0,0,0
+desktop,Ukraine,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Palestine,<Other>,<Other>,1,0,0,0,0,0,0
+desktop,Cambodia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Iraq,<Other>,<Other>,1,0,0,0,0,0,0
+mobile,Macao,google,cpc,1,1,0,0,0,0,0
+tablet,Bangladesh,google,cpc,1,1,0,0,0,0,0
+tablet,Czechia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Myanmar (Burma),(direct),(none),1,0,0,0,0,0,0
+desktop,Puerto Rico,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Sri Lanka,<Other>,referral,1,0,0,0,0,0,0
+desktop,Kosovo,<Other>,organic,1,0,0,0,0,0,0
+tablet,Mongolia,(data deleted),(data deleted),1,1,0,0,0,0,0
+tablet,Bangladesh,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Finland,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Pakistan,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Azerbaijan,(data deleted),(data deleted),1,1,0,0,0,0,0
+tablet,Greece,google,cpc,1,0,0,0,0,0,0
+tablet,Iceland,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,Lithuania,google,organic,1,0,0,0,0,0,0
+tablet,Australia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Latvia,<Other>,organic,1,0,0,0,0,0,0
+mobile,Malta,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+mobile,Cyprus,<Other>,organic,1,1,1,0,0,0,0
+tablet,South Africa,(direct),(none),1,0,0,0,0,0,0
+desktop,Belarus,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Guatemala,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Pakistan,<Other>,referral,1,0,0,0,0,0,0
+desktop,Kosovo,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+mobile,Luxembourg,google,cpc,1,0,0,0,0,0,0
+desktop,Malta,google,cpc,1,0,0,0,0,0,0
+tablet,Argentina,shop.googlemerchandisestore.com,referral,1,1,0,0,0,0,0
+desktop,Iceland,<Other>,organic,1,0,0,0,0,0,0
+mobile,Estonia,<Other>,organic,1,0,0,0,0,0,0
+desktop,Nepal,<Other>,organic,1,0,0,0,0,0,0
+tablet,Bolivia,<Other>,referral,1,0,0,0,0,0,0
+tablet,Serbia,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,South Korea,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Costa Rica,<Other>,referral,1,1,0,0,0,0,0
+tablet,Serbia,<Other>,<Other>,1,1,0,0,0,0,0
+mobile,Ghana,(data deleted),(data deleted),1,1,0,0,0,0,0
+tablet,Azerbaijan,google,organic,1,0,0,0,0,0,0
+mobile,Bangladesh,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Philippines,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+mobile,Serbia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Chile,<Other>,<Other>,1,0,0,0,0,0,0
+tablet,Morocco,<Other>,referral,1,0,0,0,0,0,0
+tablet,Colombia,(data deleted),(data deleted),1,0,0,0,0,0,0
+desktop,El Salvador,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Singapore,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Dominican Republic,(direct),(none),1,0,0,0,0,0,0
+tablet,Denmark,<Other>,organic,1,0,0,0,0,0,0
+desktop,Canada,(data deleted),referral,1,0,0,0,0,0,0
+tablet,Trinidad & Tobago,google,organic,1,0,0,0,0,0,0
+tablet,Malta,google,organic,1,1,0,0,0,0,0
+mobile,Oman,(data deleted),(data deleted),1,1,0,0,0,0,0
+tablet,Pakistan,<Other>,organic,1,0,0,0,0,0,0
+tablet,Belgium,google,cpc,1,0,0,0,0,0,0
+mobile,Kazakhstan,<Other>,organic,1,0,0,0,0,0,0
+tablet,Armenia,(direct),(none),1,1,0,0,0,0,0
+mobile,Albania,shop.googlemerchandisestore.com,referral,1,0,0,0,0,0,0
+tablet,South Africa,shop.googlemerchandisestore.com,referral,1,1,0,0,0,0,0
+desktop,Denmark,<Other>,(data deleted),1,1,1,0,0,0,0
+mobile,Egypt,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Latvia,(data deleted),(data deleted),1,0,0,0,0,0,0
+tablet,Czechia,<Other>,referral,1,1,0,0,0,0,0
+tablet,Bulgaria,<Other>,organic,1,0,0,0,0,0,0
+desktop,Guatemala,<Other>,organic,1,0,0,0,0,0,0
+mobile,Russia,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Colombia,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Ghana,<Other>,organic,1,0,0,0,0,0,0
+tablet,Czechia,google,cpc,1,0,0,0,0,0,0
+mobile,Pakistan,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Brazil,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Canada,<Other>,(data deleted),1,1,0,0,0,0,0
+desktop,Hong Kong,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Switzerland,<Other>,(data deleted),1,1,0,0,0,0,0
+tablet,Bulgaria,(direct),(none),1,0,0,0,0,0,0
+desktop,Vietnam,<Other>,(data deleted),1,0,0,0,0,0,0
+desktop,Poland,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,Bosnia & Herzegovina,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Georgia,<Other>,organic,1,0,0,0,0,0,0
+tablet,Serbia,(direct),(none),1,0,0,0,0,0,0
+mobile,Philippines,<Other>,(data deleted),1,0,0,0,0,0,0
+mobile,France,<Other>,(data deleted),1,0,0,0,0,0,0
+tablet,Netherlands,(data deleted),(data deleted),1,0,0,0,0,0,0
+mobile,Azerbaijan,<Other>,organic,1,1,0,0,0,0,0

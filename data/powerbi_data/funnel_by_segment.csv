@@ -1,0 +1,133 @@
+dimension,segment,is_obfuscated,sessions_reached,stage,stage_order,pct_of_top
+Country,All other countries,False,92519,1. Session,1,1.0
+Country,All other countries,False,19693,2. Product View,2,0.2129
+Country,All other countries,False,3837,3. Add to Cart,3,0.0415
+Country,All other countries,False,1485,4. Checkout Started,4,0.0161
+Country,All other countries,False,995,5. Payment Info,5,0.0108
+Country,All other countries,False,701,6. Purchase,6,0.0076
+Country,Canada,False,26824,1. Session,1,1.0
+Country,Canada,False,5852,2. Product View,2,0.2182
+Country,Canada,False,1184,3. Add to Cart,3,0.0441
+Country,Canada,False,488,4. Checkout Started,4,0.0182
+Country,Canada,False,318,5. Payment Info,5,0.0119
+Country,Canada,False,232,6. Purchase,6,0.0086
+Country,China,False,6258,1. Session,1,1.0
+Country,China,False,1344,2. Product View,2,0.2148
+Country,China,False,279,3. Add to Cart,3,0.0446
+Country,China,False,105,4. Checkout Started,4,0.0168
+Country,China,False,60,5. Payment Info,5,0.0096
+Country,China,False,47,6. Purchase,6,0.0075
+Country,France,False,7162,1. Session,1,1.0
+Country,France,False,1493,2. Product View,2,0.2085
+Country,France,False,291,3. Add to Cart,3,0.0406
+Country,France,False,109,4. Checkout Started,4,0.0152
+Country,France,False,76,5. Payment Info,5,0.0106
+Country,France,False,60,6. Purchase,6,0.0084
+Country,Germany,False,6393,1. Session,1,1.0
+Country,Germany,False,1247,2. Product View,2,0.1951
+Country,Germany,False,233,3. Add to Cart,3,0.0364
+Country,Germany,False,95,4. Checkout Started,4,0.0149
+Country,Germany,False,67,5. Payment Info,5,0.0105
+Country,Germany,False,47,6. Purchase,6,0.0074
+Country,India,False,33769,1. Session,1,1.0
+Country,India,False,7264,2. Product View,2,0.2151
+Country,India,False,1389,3. Add to Cart,3,0.0411
+Country,India,False,520,4. Checkout Started,4,0.0154
+Country,India,False,347,5. Payment Info,5,0.0103
+Country,India,False,260,6. Purchase,6,0.0077
+Country,Italy,False,4998,1. Session,1,1.0
+Country,Italy,False,1109,2. Product View,2,0.2219
+Country,Italy,False,211,3. Add to Cart,3,0.0422
+Country,Italy,False,84,4. Checkout Started,4,0.0168
+Country,Italy,False,43,5. Payment Info,5,0.0086
+Country,Italy,False,32,6. Purchase,6,0.0064
+Country,Spain,False,6667,1. Session,1,1.0
+Country,Spain,False,1388,2. Product View,2,0.2082
+Country,Spain,False,282,3. Add to Cart,3,0.0423
+Country,Spain,False,122,4. Checkout Started,4,0.0183
+Country,Spain,False,79,5. Payment Info,5,0.0118
+Country,Spain,False,63,6. Purchase,6,0.0094
+Country,Taiwan,False,6057,1. Session,1,1.0
+Country,Taiwan,False,1309,2. Product View,2,0.2161
+Country,Taiwan,False,259,3. Add to Cart,3,0.0428
+Country,Taiwan,False,98,4. Checkout Started,4,0.0162
+Country,Taiwan,False,66,5. Payment Info,5,0.0109
+Country,Taiwan,False,46,6. Purchase,6,0.0076
+Country,United Kingdom,False,11327,1. Session,1,1.0
+Country,United Kingdom,False,2400,2. Product View,2,0.2119
+Country,United Kingdom,False,467,3. Add to Cart,3,0.0412
+Country,United Kingdom,False,183,4. Checkout Started,4,0.0162
+Country,United Kingdom,False,116,5. Payment Info,5,0.0102
+Country,United Kingdom,False,92,6. Purchase,6,0.0081
+Country,United States,False,158155,1. Session,1,1.0
+Country,United States,False,33921,2. Product View,2,0.2145
+Country,United States,False,6741,3. Add to Cart,3,0.0426
+Country,United States,False,2670,4. Checkout Started,4,0.0169
+Country,United States,False,1691,5. Payment Info,5,0.0107
+Country,United States,False,1268,6. Purchase,6,0.008
+Device,desktop,False,208942,1. Session,1,1.0
+Device,desktop,False,44819,2. Product View,2,0.2145
+Device,desktop,False,8780,3. Add to Cart,3,0.042
+Device,desktop,False,3425,4. Checkout Started,4,0.0164
+Device,desktop,False,2196,5. Payment Info,5,0.0105
+Device,desktop,False,1606,6. Purchase,6,0.0077
+Device,mobile,False,143185,1. Session,1,1.0
+Device,mobile,False,30501,2. Product View,2,0.213
+Device,mobile,False,6072,3. Add to Cart,3,0.0424
+Device,mobile,False,2404,4. Checkout Started,4,0.0168
+Device,mobile,False,1574,5. Payment Info,5,0.011
+Device,mobile,False,1180,6. Purchase,6,0.0082
+Device,tablet,False,8002,1. Session,1,1.0
+Device,tablet,False,1700,2. Product View,2,0.2124
+Device,tablet,False,321,3. Add to Cart,3,0.0401
+Device,tablet,False,130,4. Checkout Started,4,0.0162
+Device,tablet,False,88,5. Payment Info,5,0.011
+Device,tablet,False,62,6. Purchase,6,0.0077
+Traffic Source,(data deleted) / (data deleted),True,22233,1. Session,1,1.0
+Traffic Source,(data deleted) / (data deleted),True,5656,2. Product View,2,0.2544
+Traffic Source,(data deleted) / (data deleted),True,1450,3. Add to Cart,3,0.0652
+Traffic Source,(data deleted) / (data deleted),True,643,4. Checkout Started,4,0.0289
+Traffic Source,(data deleted) / (data deleted),True,522,5. Payment Info,5,0.0235
+Traffic Source,(data deleted) / (data deleted),True,392,6. Purchase,6,0.0176
+Traffic Source,(direct) / (none),False,83459,1. Session,1,1.0
+Traffic Source,(direct) / (none),False,17678,2. Product View,2,0.2118
+Traffic Source,(direct) / (none),False,3507,3. Add to Cart,3,0.042
+Traffic Source,(direct) / (none),False,1386,4. Checkout Started,4,0.0166
+Traffic Source,(direct) / (none),False,872,5. Payment Info,5,0.0104
+Traffic Source,(direct) / (none),False,643,6. Purchase,6,0.0077
+Traffic Source,<Other> / <Other>,True,52057,1. Session,1,1.0
+Traffic Source,<Other> / <Other>,True,10589,2. Product View,2,0.2034
+Traffic Source,<Other> / <Other>,True,1981,3. Add to Cart,3,0.0381
+Traffic Source,<Other> / <Other>,True,759,4. Checkout Started,4,0.0146
+Traffic Source,<Other> / <Other>,True,420,5. Payment Info,5,0.0081
+Traffic Source,<Other> / <Other>,True,301,6. Purchase,6,0.0058
+Traffic Source,<Other> / organic,True,10163,1. Session,1,1.0
+Traffic Source,<Other> / organic,True,2077,2. Product View,2,0.2044
+Traffic Source,<Other> / organic,True,394,3. Add to Cart,3,0.0388
+Traffic Source,<Other> / organic,True,141,4. Checkout Started,4,0.0139
+Traffic Source,<Other> / organic,True,81,5. Payment Info,5,0.008
+Traffic Source,<Other> / organic,True,62,6. Purchase,6,0.0061
+Traffic Source,<Other> / referral,True,34672,1. Session,1,1.0
+Traffic Source,<Other> / referral,True,7455,2. Product View,2,0.215
+Traffic Source,<Other> / referral,True,1457,3. Add to Cart,3,0.042
+Traffic Source,<Other> / referral,True,557,4. Checkout Started,4,0.0161
+Traffic Source,<Other> / referral,True,363,5. Payment Info,5,0.0105
+Traffic Source,<Other> / referral,True,268,6. Purchase,6,0.0077
+Traffic Source,google / cpc,False,15617,1. Session,1,1.0
+Traffic Source,google / cpc,False,3167,2. Product View,2,0.2028
+Traffic Source,google / cpc,False,564,3. Add to Cart,3,0.0361
+Traffic Source,google / cpc,False,208,4. Checkout Started,4,0.0133
+Traffic Source,google / cpc,False,122,5. Payment Info,5,0.0078
+Traffic Source,google / cpc,False,92,6. Purchase,6,0.0059
+Traffic Source,google / organic,False,112678,1. Session,1,1.0
+Traffic Source,google / organic,False,23663,2. Product View,2,0.21
+Traffic Source,google / organic,False,4339,3. Add to Cart,3,0.0385
+Traffic Source,google / organic,False,1647,4. Checkout Started,4,0.0146
+Traffic Source,google / organic,False,1022,5. Payment Info,5,0.0091
+Traffic Source,google / organic,False,738,6. Purchase,6,0.0065
+Traffic Source,shop.googlemerchandisestore.com / referral,False,28849,1. Session,1,1.0
+Traffic Source,shop.googlemerchandisestore.com / referral,False,6634,2. Product View,2,0.23
+Traffic Source,shop.googlemerchandisestore.com / referral,False,1459,3. Add to Cart,3,0.0506
+Traffic Source,shop.googlemerchandisestore.com / referral,False,610,4. Checkout Started,4,0.0211
+Traffic Source,shop.googlemerchandisestore.com / referral,False,449,5. Payment Info,5,0.0156
+Traffic Source,shop.googlemerchandisestore.com / referral,False,346,6. Purchase,6,0.012

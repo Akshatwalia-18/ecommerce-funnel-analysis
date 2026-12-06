@@ -1,0 +1,5 @@
+scenario,extra_orders,pct_increase_in_orders,baseline_orders
+Add-to-cart rate +1 point (19.7% to 20.7%),145,5.1,2848
+Checkout-to-payment rate +5 points,220,7.7,2848
+Payment-to-purchase rate +5 points,193,6.8,2848
+Google organic converts as well as direct traffic,135,4.7,2848

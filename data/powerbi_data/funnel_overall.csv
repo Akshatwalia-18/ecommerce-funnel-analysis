@@ -1,0 +1,7 @@
+stage_order,stage,sessions,pct_of_previous,pct_of_top,dropoff_from_previous,lost_sessions
+1,1. Session,360129,,1.0,,0
+2,2. Product View,77020,0.2139,0.2139,0.7861,283109
+3,3. Add to Cart,15173,0.197,0.0421,0.803,61847
+4,4. Checkout Started,5959,0.3927,0.0165,0.6073,9214
+5,5. Payment Info,3858,0.6474,0.0107,0.3526,2101
+6,6. Purchase,2848,0.7382,0.0079,0.2618,1010
